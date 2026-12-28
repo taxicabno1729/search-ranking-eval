@@ -1,0 +1,1201 @@
+item_id,title,category,brand,attrs,price,popularity
+I0001,alba headphones earbud noise cancelling m0001,headphones,alba,earbud|noise cancelling,166.02,0.2264
+I0002,mako laptop 16gb ram refurbished lite m0002,laptop,mako,16gb ram|refurbished,1558.83,0.578
+I0003,helix camera compact 4k video plus m0003,camera,helix,compact|4k video,781.88,0.3412
+I0004,mako coffee maker drip single serve classic m0004,coffee maker,mako,drip|single serve,133.3,0.5674
+I0005,north running shoes trail lightweight m0005,running shoes,north,trail|lightweight,127.67,0.5941
+I0006,sable smartwatch amoled heart rate m0006,smartwatch,sable,amoled|heart rate,296.53,0.5207
+I0007,woven backpack minimal travel plus m0007,backpack,woven,minimal|travel,79.07,0.1104
+I0008,sable speaker bookshelf portable lite m0008,speaker,sable,bookshelf|portable,189.29,0.5395
+I0009,echelon monitor portable ultrawide m0009,monitor,echelon,portable|ultrawide,285.65,0.3948
+I0010,jolt keyboard compact wireless max m0010,keyboard,jolt,compact|wireless,165.23,0.2976
+I0011,opel tablet kids android classic m0011,tablet,opel,kids|android,581.67,0.8352
+I0012,jolt vacuum robot hepa m0012,vacuum,jolt,robot|hepa,203.21,0.4828
+I0013,grove headphones earbud wireless classic m0013,headphones,grove,earbud|wireless,146.23,0.7223
+I0014,dune laptop ultrabook gaming m0014,laptop,dune,ultrabook|gaming,510.12,0.7853
+I0015,lumen camera mirrorless compact plus m0015,camera,lumen,mirrorless|compact,997.99,0.3371
+I0016,xeno coffee maker espresso single serve m0016,coffee maker,xeno,espresso|single serve,109.56,0.3399
+I0017,nexa running shoes racing cushioned m0017,running shoes,nexa,racing|cushioned,64.22,0.5035
+I0018,juno smartwatch amoled gps pro m0018,smartwatch,juno,amoled|gps,367.28,0.8688
+I0019,harbor backpack waterproof hiking classic m0019,backpack,harbor,waterproof|hiking,49.73,0.5435
+I0020,quill speaker portable smart m0020,speaker,quill,portable|smart,226.21,0.7148
+I0021,indigo monitor portable curved classic m0021,monitor,indigo,portable|curved,300.65,0.455
+I0022,zephyr keyboard rgb compact m0022,keyboard,zephyr,rgb|compact,95.43,0.3445
+I0023,jolt tablet stylus android m0023,tablet,jolt,stylus|android,913.7,0.4344
+I0024,nexa vacuum pet robot m0024,vacuum,nexa,pet|robot,209.24,0.311
+I0025,indigo headphones earbud wireless classic m0025,headphones,indigo,earbud|wireless,178.16,0.6693
+I0026,mica laptop ultrabook refurbished lite m0026,laptop,mica,ultrabook|refurbished,1644.6,0.382
+I0027,xeno camera waterproof compact lite m0027,camera,xeno,waterproof|compact,786.32,0.6209
+I0028,sable coffee maker portable drip classic m0028,coffee maker,sable,portable|drip,164.72,0.1296
+I0029,xeno running shoes racing waterproof m0029,running shoes,xeno,racing|waterproof,54.84,0.1869
+I0030,loft smartwatch amoled solar m0030,smartwatch,loft,amoled|solar,195.42,0.4256
+I0031,brisk backpack hiking waterproof m0031,backpack,brisk,hiking|waterproof,112.39,0.1507
+I0032,rune speaker portable bluetooth plus m0032,speaker,rune,portable|bluetooth,157.02,0.3958
+I0033,brynn monitor portable curved plus m0033,monitor,brynn,portable|curved,449.39,0.6363
+I0034,alba keyboard rgb mechanical m0034,keyboard,alba,rgb|mechanical,89.57,0.708
+I0035,cobalt tablet rugged drawing plus m0035,tablet,cobalt,rugged|drawing,457.44,0.4671
+I0036,zephyr vacuum cordless hepa m0036,vacuum,zephyr,cordless|hepa,300.07,0.3249
+I0037,sable headphones earbud studio m0037,headphones,sable,earbud|studio,134.16,0.2663
+I0038,daxin laptop gaming 16gb ram m0038,laptop,daxin,gaming|16gb ram,688.17,0.704
+I0039,mica camera waterproof mirrorless pro m0039,camera,mica,waterproof|mirrorless,854.04,0.3146
+I0040,jolt coffee maker espresso grinder max m0040,coffee maker,jolt,espresso|grinder,182.9,0.153
+I0041,woven running shoes trail racing classic m0041,running shoes,woven,trail|racing,85.59,0.4482
+I0042,grove smartwatch fitness amoled lite m0042,smartwatch,grove,fitness|amoled,358.35,0.5143
+I0043,north backpack hiking waterproof m0043,backpack,north,hiking|waterproof,90.83,0.5914
+I0044,yarrow speaker bookshelf party m0044,speaker,yarrow,bookshelf|party,112.84,0.2675
+I0045,echelon monitor 4k gaming m0045,monitor,echelon,4k|gaming,319.99,0.4188
+I0046,daxin keyboard wireless ergonomic m0046,keyboard,daxin,wireless|ergonomic,113.8,0.0573
+I0047,grove tablet android rugged max m0047,tablet,grove,android|rugged,843.37,0.1308
+I0048,nexa vacuum robot handheld classic m0048,vacuum,nexa,robot|handheld,226.07,0.463
+I0049,lumen headphones earbud wireless pro m0049,headphones,lumen,earbud|wireless,351.25,0.4384
+I0050,kite laptop gaming refurbished m0050,laptop,kite,gaming|refurbished,803.65,0.4167
+I0051,indigo camera waterproof compact plus m0051,camera,indigo,waterproof|compact,766.27,0.612
+I0052,vanta coffee maker single serve grinder m0052,coffee maker,vanta,single serve|grinder,151.08,0.2074
+I0053,kite running shoes cushioned trail max m0053,running shoes,kite,cushioned|trail,116.66,0.7555
+I0054,daxin smartwatch heart rate amoled classic m0054,smartwatch,daxin,heart rate|amoled,202.24,0.34
+I0055,loft backpack minimal hiking classic m0055,backpack,loft,minimal|hiking,69.14,0.3908
+I0056,woven speaker bluetooth party plus m0056,speaker,woven,bluetooth|party,116.1,0.3725
+I0057,lumen monitor 4k ultrawide m0057,monitor,lumen,4k|ultrawide,388.63,0.6945
+I0058,fenn keyboard rgb ergonomic m0058,keyboard,fenn,rgb|ergonomic,96.16,0.2142
+I0059,yarrow tablet rugged android max m0059,tablet,yarrow,rugged|android,371.05,0.338
+I0060,ember vacuum robot cordless m0060,vacuum,ember,robot|cordless,216.38,0.0942
+I0061,mica headphones noise cancelling wireless m0061,headphones,mica,noise cancelling|wireless,171.47,0.3172
+I0062,nexa laptop 16gb ram ultrabook m0062,laptop,nexa,16gb ram|ultrabook,795.65,0.4398
+I0063,cobalt camera dslr mirrorless lite m0063,camera,cobalt,dslr|mirrorless,797.65,0.7483
+I0064,alba coffee maker portable single serve max m0064,coffee maker,alba,portable|single serve,210.76,0.2662
+I0065,loft running shoes lightweight trail classic m0065,running shoes,loft,lightweight|trail,96.82,0.5522
+I0066,grove smartwatch fitness heart rate m0066,smartwatch,grove,fitness|heart rate,520.0,0.7868
+I0067,harbor backpack minimal travel m0067,backpack,harbor,minimal|travel,74.16,0.2745
+I0068,lumen speaker bookshelf bluetooth max m0068,speaker,lumen,bookshelf|bluetooth,123.02,0.5847
+I0069,dune monitor gaming curved lite m0069,monitor,dune,gaming|curved,301.56,0.2391
+I0070,gable keyboard ergonomic wireless lite m0070,keyboard,gable,ergonomic|wireless,67.32,0.4469
+I0071,juno tablet kids drawing m0071,tablet,juno,kids|drawing,572.43,0.6464
+I0072,daxin vacuum hepa pet m0072,vacuum,daxin,hepa|pet,490.56,0.442
+I0073,pique headphones wireless earbud m0073,headphones,pique,wireless|earbud,234.36,0.4136
+I0074,zephyr laptop refurbished ultrabook classic m0074,laptop,zephyr,refurbished|ultrabook,2439.59,0.6885
+I0075,rune camera waterproof compact max m0075,camera,rune,waterproof|compact,1026.67,0.2769
+I0076,rune coffee maker single serve drip max m0076,coffee maker,rune,single serve|drip,164.03,0.7558
+I0077,alba running shoes lightweight cushioned lite m0077,running shoes,alba,lightweight|cushioned,192.71,0.7015
+I0078,flint smartwatch heart rate amoled plus m0078,smartwatch,flint,heart rate|amoled,158.38,0.2959
+I0079,aurex backpack hiking travel plus m0079,backpack,aurex,hiking|travel,55.21,0.6725
+I0080,cobalt speaker portable smart plus m0080,speaker,cobalt,portable|smart,147.71,0.6082
+I0081,cinder monitor curved gaming max m0081,monitor,cinder,curved|gaming,353.59,0.1592
+I0082,mica keyboard wireless compact max m0082,keyboard,mica,wireless|compact,87.93,0.3572
+I0083,quill tablet rugged drawing m0083,tablet,quill,rugged|drawing,387.72,0.6708
+I0084,aurex vacuum robot hepa classic m0084,vacuum,aurex,robot|hepa,314.54,0.4889
+I0085,taro headphones noise cancelling over ear m0085,headphones,taro,noise cancelling|over ear,218.62,0.3935
+I0086,daxin laptop gaming refurbished plus m0086,laptop,daxin,gaming|refurbished,1373.95,0.7898
+I0087,daxin camera 4k video dslr pro m0087,camera,daxin,4k video|dslr,1380.49,0.4028
+I0088,iris coffee maker portable espresso plus m0088,coffee maker,iris,portable|espresso,117.99,0.5644
+I0089,pique running shoes trail racing classic m0089,running shoes,pique,trail|racing,54.37,0.3324
+I0090,jolt smartwatch solar gps classic m0090,smartwatch,jolt,solar|gps,291.16,0.5135
+I0091,vanta backpack waterproof laptop plus m0091,backpack,vanta,waterproof|laptop,62.26,0.5978
+I0092,quill speaker portable party pro m0092,speaker,quill,portable|party,177.4,0.5459
+I0093,indigo monitor 4k portable max m0093,monitor,indigo,4k|portable,527.05,0.3719
+I0094,mako keyboard ergonomic compact plus m0094,keyboard,mako,ergonomic|compact,118.03,0.8709
+I0095,jolt tablet kids android max m0095,tablet,jolt,kids|android,513.98,0.203
+I0096,zephyr vacuum handheld robot lite m0096,vacuum,zephyr,handheld|robot,245.89,0.3729
+I0097,echelon headphones studio over ear classic m0097,headphones,echelon,studio|over ear,246.06,0.4485
+I0098,mica laptop ultrabook oled screen m0098,laptop,mica,ultrabook|oled screen,757.74,0.4485
+I0099,umbra camera dslr compact plus m0099,camera,umbra,dslr|compact,775.44,0.2028
+I0100,daxin coffee maker portable grinder pro m0100,coffee maker,daxin,portable|grinder,116.12,0.5264
+I0101,umbra running shoes racing waterproof max m0101,running shoes,umbra,racing|waterproof,161.04,0.5782
+I0102,lumen smartwatch fitness amoled classic m0102,smartwatch,lumen,fitness|amoled,274.8,0.1385
+I0103,zephyr backpack minimal hiking m0103,backpack,zephyr,minimal|hiking,151.19,0.3186
+I0104,rune speaker portable bluetooth lite m0104,speaker,rune,portable|bluetooth,170.04,0.5103
+I0105,yarrow monitor 4k gaming plus m0105,monitor,yarrow,4k|gaming,326.52,0.3065
+I0106,iris keyboard rgb ergonomic max m0106,keyboard,iris,rgb|ergonomic,123.29,0.3387
+I0107,helix tablet drawing android classic m0107,tablet,helix,drawing|android,437.46,0.4375
+I0108,zephyr vacuum pet cordless max m0108,vacuum,zephyr,pet|cordless,265.82,0.4508
+I0109,brynn headphones studio wireless m0109,headphones,brynn,studio|wireless,159.37,0.5119
+I0110,daxin laptop refurbished gaming classic m0110,laptop,daxin,refurbished|gaming,718.77,0.4458
+I0111,xeno camera compact 4k video m0111,camera,xeno,compact|4k video,563.18,0.3193
+I0112,opel coffee maker espresso drip m0112,coffee maker,opel,espresso|drip,135.75,0.7751
+I0113,ember running shoes trail lightweight lite m0113,running shoes,ember,trail|lightweight,129.21,0.3954
+I0114,brynn smartwatch heart rate fitness lite m0114,smartwatch,brynn,heart rate|fitness,453.72,0.4299
+I0115,mako backpack hiking waterproof m0115,backpack,mako,hiking|waterproof,140.77,0.5481
+I0116,xeno speaker smart bluetooth plus m0116,speaker,xeno,smart|bluetooth,193.63,0.4138
+I0117,daxin monitor gaming curved m0117,monitor,daxin,gaming|curved,346.47,0.5411
+I0118,kestrel keyboard mechanical compact m0118,keyboard,kestrel,mechanical|compact,55.91,0.431
+I0119,rune tablet kids android classic m0119,tablet,rune,kids|android,565.82,0.2067
+I0120,juno vacuum cordless pet m0120,vacuum,juno,cordless|pet,220.02,0.4053
+I0121,jolt headphones wireless noise cancelling m0121,headphones,jolt,wireless|noise cancelling,185.53,0.5123
+I0122,mako laptop 16gb ram ultrabook max m0122,laptop,mako,16gb ram|ultrabook,1034.62,0.6768
+I0123,lumen camera waterproof compact m0123,camera,lumen,waterproof|compact,1419.34,0.83
+I0124,dune coffee maker single serve portable m0124,coffee maker,dune,single serve|portable,125.57,0.5115
+I0125,dune running shoes waterproof racing m0125,running shoes,dune,waterproof|racing,122.52,0.2538
+I0126,helix smartwatch amoled gps pro m0126,smartwatch,helix,amoled|gps,379.71,0.3674
+I0127,kestrel backpack hiking waterproof max m0127,backpack,kestrel,hiking|waterproof,111.63,0.6919
+I0128,lumen speaker smart bookshelf pro m0128,speaker,lumen,smart|bookshelf,119.11,0.0875
+I0129,helix monitor 4k gaming max m0129,monitor,helix,4k|gaming,359.72,0.2624
+I0130,harbor keyboard mechanical wireless m0130,keyboard,harbor,mechanical|wireless,76.43,0.5609
+I0131,kite tablet stylus rugged m0131,tablet,kite,stylus|rugged,863.43,0.3567
+I0132,cinder vacuum cordless pet m0132,vacuum,cinder,cordless|pet,226.94,0.2878
+I0133,kestrel headphones studio over ear m0133,headphones,kestrel,studio|over ear,185.42,0.2618
+I0134,daxin laptop oled screen 16gb ram lite m0134,laptop,daxin,oled screen|16gb ram,2114.88,0.166
+I0135,mako camera mirrorless compact m0135,camera,mako,mirrorless|compact,446.69,0.4295
+I0136,ember coffee maker espresso portable pro m0136,coffee maker,ember,espresso|portable,218.31,0.673
+I0137,zephyr running shoes lightweight waterproof lite m0137,running shoes,zephyr,lightweight|waterproof,195.17,0.7632
+I0138,brynn smartwatch solar amoled classic m0138,smartwatch,brynn,solar|amoled,362.23,0.3637
+I0139,flint backpack laptop hiking plus m0139,backpack,flint,laptop|hiking,189.74,0.4397
+I0140,sable speaker portable bookshelf max m0140,speaker,sable,portable|bookshelf,235.45,0.6116
+I0141,yarrow monitor portable 4k m0141,monitor,yarrow,portable|4k,503.67,0.7845
+I0142,brisk keyboard rgb compact max m0142,keyboard,brisk,rgb|compact,66.59,0.2789
+I0143,iris tablet android stylus m0143,tablet,iris,android|stylus,621.51,0.3977
+I0144,zephyr vacuum pet hepa plus m0144,vacuum,zephyr,pet|hepa,336.68,0.3724
+I0145,helix headphones studio over ear classic m0145,headphones,helix,studio|over ear,211.89,0.2786
+I0146,vanta laptop 16gb ram gaming classic m0146,laptop,vanta,16gb ram|gaming,2093.18,0.6881
+I0147,yarrow camera mirrorless compact m0147,camera,yarrow,mirrorless|compact,760.25,0.5538
+I0148,indigo coffee maker grinder portable m0148,coffee maker,indigo,grinder|portable,167.52,0.6993
+I0149,sable running shoes trail racing m0149,running shoes,sable,trail|racing,95.62,0.3423
+I0150,woven smartwatch fitness gps max m0150,smartwatch,woven,fitness|gps,279.82,0.1819
+I0151,gable backpack minimal waterproof max m0151,backpack,gable,minimal|waterproof,88.05,0.1254
+I0152,indigo speaker portable bluetooth max m0152,speaker,indigo,portable|bluetooth,125.14,0.5352
+I0153,mako monitor ultrawide portable lite m0153,monitor,mako,ultrawide|portable,241.28,0.0691
+I0154,echelon keyboard mechanical ergonomic m0154,keyboard,echelon,mechanical|ergonomic,90.76,0.4363
+I0155,xeno tablet kids drawing m0155,tablet,xeno,kids|drawing,576.87,0.4339
+I0156,woven vacuum cordless handheld m0156,vacuum,woven,cordless|handheld,205.9,0.2523
+I0157,zephyr headphones earbud over ear m0157,headphones,zephyr,earbud|over ear,188.13,0.6305
+I0158,juno laptop oled screen 16gb ram m0158,laptop,juno,oled screen|16gb ram,946.8,0.4354
+I0159,kestrel camera waterproof compact max m0159,camera,kestrel,waterproof|compact,585.14,0.2285
+I0160,brynn coffee maker portable single serve classic m0160,coffee maker,brynn,portable|single serve,77.96,0.2548
+I0161,flint running shoes racing lightweight max m0161,running shoes,flint,racing|lightweight,155.16,0.0871
+I0162,daxin smartwatch solar heart rate max m0162,smartwatch,daxin,solar|heart rate,213.13,0.3592
+I0163,yarrow backpack travel waterproof m0163,backpack,yarrow,travel|waterproof,86.3,0.7039
+I0164,pique speaker smart portable m0164,speaker,pique,smart|portable,81.34,0.2393
+I0165,sable monitor portable ultrawide plus m0165,monitor,sable,portable|ultrawide,210.49,0.4793
+I0166,lumen keyboard mechanical wireless m0166,keyboard,lumen,mechanical|wireless,70.74,0.2806
+I0167,lumen tablet stylus rugged classic m0167,tablet,lumen,stylus|rugged,444.96,0.7699
+I0168,opel vacuum hepa robot pro m0168,vacuum,opel,hepa|robot,399.13,0.3431
+I0169,helix headphones studio over ear m0169,headphones,helix,studio|over ear,103.59,0.3089
+I0170,vanta laptop gaming refurbished pro m0170,laptop,vanta,gaming|refurbished,891.95,0.3443
+I0171,lumen camera mirrorless waterproof plus m0171,camera,lumen,mirrorless|waterproof,1629.0,0.7162
+I0172,vanta coffee maker drip grinder classic m0172,coffee maker,vanta,drip|grinder,116.34,0.3004
+I0173,iris running shoes cushioned lightweight m0173,running shoes,iris,cushioned|lightweight,101.4,0.2919
+I0174,taro smartwatch amoled fitness m0174,smartwatch,taro,amoled|fitness,115.09,0.1125
+I0175,cinder backpack hiking travel plus m0175,backpack,cinder,hiking|travel,84.07,0.4773
+I0176,mako speaker portable bluetooth pro m0176,speaker,mako,portable|bluetooth,118.49,0.2811
+I0177,xeno monitor curved gaming m0177,monitor,xeno,curved|gaming,253.68,0.858
+I0178,rune keyboard rgb compact classic m0178,keyboard,rune,rgb|compact,96.71,0.322
+I0179,cobalt tablet kids rugged m0179,tablet,cobalt,kids|rugged,425.73,0.3311
+I0180,mako vacuum hepa robot m0180,vacuum,mako,hepa|robot,226.48,0.4775
+I0181,daxin headphones over ear earbud plus m0181,headphones,daxin,over ear|earbud,194.77,0.1373
+I0182,nexa laptop gaming oled screen m0182,laptop,nexa,gaming|oled screen,780.39,0.8876
+I0183,zephyr camera 4k video mirrorless m0183,camera,zephyr,4k video|mirrorless,727.0,0.2993
+I0184,nexa coffee maker grinder espresso plus m0184,coffee maker,nexa,grinder|espresso,97.13,0.7679
+I0185,daxin running shoes cushioned waterproof max m0185,running shoes,daxin,cushioned|waterproof,217.05,0.5767
+I0186,fenn smartwatch solar heart rate classic m0186,smartwatch,fenn,solar|heart rate,231.37,0.3582
+I0187,echelon backpack travel minimal classic m0187,backpack,echelon,travel|minimal,111.88,0.4498
+I0188,umbra speaker bookshelf portable m0188,speaker,umbra,bookshelf|portable,113.63,0.1268
+I0189,fenn monitor portable gaming m0189,monitor,fenn,portable|gaming,445.01,0.4617
+I0190,zephyr keyboard ergonomic wireless m0190,keyboard,zephyr,ergonomic|wireless,101.57,0.3572
+I0191,opel tablet drawing rugged m0191,tablet,opel,drawing|rugged,420.03,0.2493
+I0192,kestrel vacuum hepa handheld m0192,vacuum,kestrel,hepa|handheld,340.85,0.2185
+I0193,nexa headphones earbud studio m0193,headphones,nexa,earbud|studio,160.92,0.4196
+I0194,juno laptop ultrabook gaming classic m0194,laptop,juno,ultrabook|gaming,1612.64,0.3849
+I0195,iris camera dslr 4k video lite m0195,camera,iris,dslr|4k video,622.07,0.5434
+I0196,iris coffee maker grinder portable plus m0196,coffee maker,iris,grinder|portable,132.79,0.4785
+I0197,aurex running shoes waterproof cushioned m0197,running shoes,aurex,waterproof|cushioned,159.65,0.3674
+I0198,xeno smartwatch fitness heart rate classic m0198,smartwatch,xeno,fitness|heart rate,289.83,0.7251
+I0199,ember backpack travel waterproof m0199,backpack,ember,travel|waterproof,87.1,0.1864
+I0200,loft speaker party smart pro m0200,speaker,loft,party|smart,137.15,0.389
+I0201,flint monitor ultrawide gaming m0201,monitor,flint,ultrawide|gaming,244.16,0.2257
+I0202,taro keyboard wireless mechanical classic m0202,keyboard,taro,wireless|mechanical,93.55,0.2115
+I0203,alba tablet android rugged max m0203,tablet,alba,android|rugged,690.77,0.5259
+I0204,opel vacuum handheld hepa lite m0204,vacuum,opel,handheld|hepa,188.43,0.2319
+I0205,nexa headphones noise cancelling over ear plus m0205,headphones,nexa,noise cancelling|over ear,283.73,0.4527
+I0206,sable laptop 16gb ram oled screen classic m0206,laptop,sable,16gb ram|oled screen,1274.17,0.5446
+I0207,loft camera dslr 4k video m0207,camera,loft,dslr|4k video,457.27,0.4824
+I0208,pique coffee maker grinder single serve m0208,coffee maker,pique,grinder|single serve,86.47,0.3516
+I0209,taro running shoes cushioned lightweight m0209,running shoes,taro,cushioned|lightweight,103.13,0.3354
+I0210,brisk smartwatch heart rate fitness pro m0210,smartwatch,brisk,heart rate|fitness,385.26,0.4198
+I0211,cinder backpack travel laptop lite m0211,backpack,cinder,travel|laptop,94.9,0.3344
+I0212,cinder speaker bookshelf bluetooth pro m0212,speaker,cinder,bookshelf|bluetooth,203.34,0.2365
+I0213,dune monitor portable ultrawide m0213,monitor,dune,portable|ultrawide,356.14,0.1482
+I0214,sable keyboard mechanical rgb classic m0214,keyboard,sable,mechanical|rgb,91.42,0.2525
+I0215,brynn tablet android stylus lite m0215,tablet,brynn,android|stylus,841.52,0.5918
+I0216,nexa vacuum handheld hepa m0216,vacuum,nexa,handheld|hepa,403.03,0.1572
+I0217,alba headphones studio wireless pro m0217,headphones,alba,studio|wireless,83.39,0.7345
+I0218,alba laptop refurbished gaming classic m0218,laptop,alba,refurbished|gaming,1003.26,0.2204
+I0219,daxin camera dslr mirrorless m0219,camera,daxin,dslr|mirrorless,775.85,0.2119
+I0220,opel coffee maker drip grinder max m0220,coffee maker,opel,drip|grinder,168.53,0.6778
+I0221,aurex running shoes trail lightweight pro m0221,running shoes,aurex,trail|lightweight,85.3,0.4946
+I0222,jolt smartwatch fitness amoled m0222,smartwatch,jolt,fitness|amoled,317.63,0.4578
+I0223,ember backpack minimal travel m0223,backpack,ember,minimal|travel,132.66,0.4536
+I0224,taro speaker bookshelf smart max m0224,speaker,taro,bookshelf|smart,143.69,0.5365
+I0225,dune monitor ultrawide curved m0225,monitor,dune,ultrawide|curved,515.18,0.4465
+I0226,jolt keyboard compact mechanical classic m0226,keyboard,jolt,compact|mechanical,139.19,0.8254
+I0227,zephyr tablet kids android classic m0227,tablet,zephyr,kids|android,491.52,0.5516
+I0228,cobalt vacuum robot handheld pro m0228,vacuum,cobalt,robot|handheld,178.57,0.0948
+I0229,alba headphones studio earbud pro m0229,headphones,alba,studio|earbud,197.75,0.4167
+I0230,taro laptop 16gb ram refurbished lite m0230,laptop,taro,16gb ram|refurbished,1052.12,0.2878
+I0231,echelon camera compact dslr m0231,camera,echelon,compact|dslr,1023.36,0.7586
+I0232,gable coffee maker espresso grinder classic m0232,coffee maker,gable,espresso|grinder,208.79,0.3203
+I0233,vanta running shoes racing trail classic m0233,running shoes,vanta,racing|trail,81.65,0.7069
+I0234,yarrow smartwatch amoled heart rate m0234,smartwatch,yarrow,amoled|heart rate,323.53,0.5198
+I0235,north backpack waterproof laptop max m0235,backpack,north,waterproof|laptop,159.34,0.4857
+I0236,vanta speaker bluetooth smart lite m0236,speaker,vanta,bluetooth|smart,109.44,0.2912
+I0237,gable monitor gaming 4k m0237,monitor,gable,gaming|4k,432.84,0.7336
+I0238,kite keyboard ergonomic compact max m0238,keyboard,kite,ergonomic|compact,184.52,0.3551
+I0239,jolt tablet android rugged plus m0239,tablet,jolt,android|rugged,604.45,0.2906
+I0240,harbor vacuum handheld pet m0240,vacuum,harbor,handheld|pet,368.72,0.138
+I0241,flint headphones earbud noise cancelling max m0241,headphones,flint,earbud|noise cancelling,364.76,0.8203
+I0242,woven laptop gaming 16gb ram max m0242,laptop,woven,gaming|16gb ram,1265.48,0.4118
+I0243,fenn camera compact 4k video classic m0243,camera,fenn,compact|4k video,720.59,0.09
+I0244,indigo coffee maker single serve portable m0244,coffee maker,indigo,single serve|portable,144.1,0.3036
+I0245,harbor running shoes lightweight cushioned plus m0245,running shoes,harbor,lightweight|cushioned,107.58,0.268
+I0246,north smartwatch amoled solar m0246,smartwatch,north,amoled|solar,172.97,0.6702
+I0247,kestrel backpack travel hiking classic m0247,backpack,kestrel,travel|hiking,64.02,0.4911
+I0248,mica speaker bluetooth party plus m0248,speaker,mica,bluetooth|party,158.6,0.347
+I0249,woven monitor 4k curved plus m0249,monitor,woven,4k|curved,571.88,0.52
+I0250,aurex keyboard mechanical ergonomic classic m0250,keyboard,aurex,mechanical|ergonomic,85.2,0.4369
+I0251,loft tablet kids android m0251,tablet,loft,kids|android,888.18,0.0816
+I0252,kite vacuum pet hepa plus m0252,vacuum,kite,pet|hepa,161.42,0.252
+I0253,brisk headphones over ear earbud m0253,headphones,brisk,over ear|earbud,211.69,0.3757
+I0254,yarrow laptop oled screen 16gb ram lite m0254,laptop,yarrow,oled screen|16gb ram,2195.44,0.7333
+I0255,pique camera 4k video mirrorless m0255,camera,pique,4k video|mirrorless,1500.04,0.8542
+I0256,dune coffee maker espresso single serve m0256,coffee maker,dune,espresso|single serve,202.14,0.7101
+I0257,brisk running shoes lightweight waterproof m0257,running shoes,brisk,lightweight|waterproof,55.29,0.3724
+I0258,iris smartwatch heart rate gps m0258,smartwatch,iris,heart rate|gps,289.84,0.0962
+I0259,brisk backpack waterproof travel max m0259,backpack,brisk,waterproof|travel,83.83,0.5491
+I0260,helix speaker party bookshelf max m0260,speaker,helix,party|bookshelf,202.23,0.2514
+I0261,quill monitor gaming ultrawide m0261,monitor,quill,gaming|ultrawide,254.58,0.6622
+I0262,gable keyboard compact mechanical plus m0262,keyboard,gable,compact|mechanical,92.89,0.6745
+I0263,iris tablet android kids plus m0263,tablet,iris,android|kids,621.48,0.5454
+I0264,grove vacuum hepa robot lite m0264,vacuum,grove,hepa|robot,349.71,0.7357
+I0265,kestrel headphones noise cancelling over ear m0265,headphones,kestrel,noise cancelling|over ear,93.04,0.3128
+I0266,north laptop gaming ultrabook m0266,laptop,north,gaming|ultrabook,1450.62,0.5569
+I0267,nexa camera waterproof dslr max m0267,camera,nexa,waterproof|dslr,617.56,0.3139
+I0268,sable coffee maker drip single serve plus m0268,coffee maker,sable,drip|single serve,137.23,0.5377
+I0269,aurex running shoes racing lightweight m0269,running shoes,aurex,racing|lightweight,146.14,0.5974
+I0270,kestrel smartwatch heart rate amoled lite m0270,smartwatch,kestrel,heart rate|amoled,263.67,0.2461
+I0271,iris backpack minimal hiking pro m0271,backpack,iris,minimal|hiking,72.34,0.598
+I0272,helix speaker portable bluetooth lite m0272,speaker,helix,portable|bluetooth,285.25,0.6389
+I0273,flint monitor ultrawide gaming max m0273,monitor,flint,ultrawide|gaming,321.95,0.5833
+I0274,juno keyboard wireless rgb classic m0274,keyboard,juno,wireless|rgb,90.74,0.7078
+I0275,fenn tablet kids drawing m0275,tablet,fenn,kids|drawing,821.07,0.2651
+I0276,woven vacuum hepa handheld max m0276,vacuum,woven,hepa|handheld,296.11,0.8072
+I0277,fenn headphones over ear studio m0277,headphones,fenn,over ear|studio,171.04,0.503
+I0278,taro laptop 16gb ram refurbished lite m0278,laptop,taro,16gb ram|refurbished,1031.11,0.1637
+I0279,kite camera compact mirrorless plus m0279,camera,kite,compact|mirrorless,1552.81,0.6719
+I0280,xeno coffee maker drip portable plus m0280,coffee maker,xeno,drip|portable,238.48,0.2353
+I0281,gable running shoes waterproof trail pro m0281,running shoes,gable,waterproof|trail,96.63,0.309
+I0282,aurex smartwatch heart rate gps lite m0282,smartwatch,aurex,heart rate|gps,137.9,0.1913
+I0283,mako backpack travel waterproof max m0283,backpack,mako,travel|waterproof,72.64,0.4882
+I0284,fenn speaker party portable pro m0284,speaker,fenn,party|portable,134.66,0.2938
+I0285,taro monitor portable ultrawide plus m0285,monitor,taro,portable|ultrawide,242.63,0.6608
+I0286,fenn keyboard compact mechanical lite m0286,keyboard,fenn,compact|mechanical,81.52,0.3239
+I0287,flint tablet stylus rugged m0287,tablet,flint,stylus|rugged,569.48,0.184
+I0288,alba vacuum cordless handheld m0288,vacuum,alba,cordless|handheld,295.72,0.4484
+I0289,umbra headphones noise cancelling over ear lite m0289,headphones,umbra,noise cancelling|over ear,176.35,0.1672
+I0290,helix laptop 16gb ram gaming m0290,laptop,helix,16gb ram|gaming,1306.66,0.0899
+I0291,brisk camera mirrorless compact m0291,camera,brisk,mirrorless|compact,976.14,0.2949
+I0292,indigo coffee maker portable espresso m0292,coffee maker,indigo,portable|espresso,139.12,0.1476
+I0293,fenn running shoes waterproof cushioned plus m0293,running shoes,fenn,waterproof|cushioned,121.9,0.6076
+I0294,helix smartwatch gps heart rate m0294,smartwatch,helix,gps|heart rate,244.61,0.4968
+I0295,umbra backpack hiking waterproof pro m0295,backpack,umbra,hiking|waterproof,115.46,0.5962
+I0296,pique speaker smart party classic m0296,speaker,pique,smart|party,122.21,0.4967
+I0297,opel monitor 4k ultrawide m0297,monitor,opel,4k|ultrawide,428.49,0.4227
+I0298,echelon keyboard compact wireless m0298,keyboard,echelon,compact|wireless,55.89,0.5194
+I0299,fenn tablet drawing kids m0299,tablet,fenn,drawing|kids,286.61,0.5112
+I0300,taro vacuum hepa pet m0300,vacuum,taro,hepa|pet,219.15,0.2766
+I0301,loft headphones noise cancelling earbud pro m0301,headphones,loft,noise cancelling|earbud,151.11,0.2527
+I0302,grove laptop oled screen ultrabook m0302,laptop,grove,oled screen|ultrabook,1861.92,0.4238
+I0303,xeno camera dslr waterproof m0303,camera,xeno,dslr|waterproof,1283.06,0.612
+I0304,north coffee maker espresso drip m0304,coffee maker,north,espresso|drip,144.49,0.2892
+I0305,rune running shoes cushioned racing m0305,running shoes,rune,cushioned|racing,65.2,0.4154
+I0306,cobalt smartwatch solar heart rate max m0306,smartwatch,cobalt,solar|heart rate,254.68,0.5089
+I0307,opel backpack travel hiking pro m0307,backpack,opel,travel|hiking,40.32,0.5515
+I0308,pique speaker bluetooth portable m0308,speaker,pique,bluetooth|portable,97.12,0.06
+I0309,mako monitor curved gaming plus m0309,monitor,mako,curved|gaming,228.22,0.6145
+I0310,aurex keyboard rgb wireless plus m0310,keyboard,aurex,rgb|wireless,179.41,0.4598
+I0311,iris tablet rugged stylus m0311,tablet,iris,rugged|stylus,625.36,0.5912
+I0312,sable vacuum hepa handheld m0312,vacuum,sable,hepa|handheld,217.91,0.1505
+I0313,brynn headphones studio earbud pro m0313,headphones,brynn,studio|earbud,194.27,0.852
+I0314,quill laptop refurbished gaming lite m0314,laptop,quill,refurbished|gaming,1194.82,0.2866
+I0315,ember camera dslr waterproof m0315,camera,ember,dslr|waterproof,483.58,0.4066
+I0316,helix coffee maker portable grinder max m0316,coffee maker,helix,portable|grinder,126.22,0.2485
+I0317,sable running shoes waterproof cushioned m0317,running shoes,sable,waterproof|cushioned,119.81,0.3223
+I0318,juno smartwatch heart rate gps classic m0318,smartwatch,juno,heart rate|gps,259.74,0.2803
+I0319,fenn backpack travel minimal m0319,backpack,fenn,travel|minimal,119.68,0.6223
+I0320,yarrow speaker party bookshelf pro m0320,speaker,yarrow,party|bookshelf,246.57,0.5573
+I0321,cinder monitor ultrawide curved lite m0321,monitor,cinder,ultrawide|curved,291.07,0.307
+I0322,ember keyboard rgb compact pro m0322,keyboard,ember,rgb|compact,80.35,0.3801
+I0323,north tablet android kids plus m0323,tablet,north,android|kids,758.11,0.3995
+I0324,cobalt vacuum pet cordless m0324,vacuum,cobalt,pet|cordless,302.7,0.4682
+I0325,indigo headphones noise cancelling earbud m0325,headphones,indigo,noise cancelling|earbud,206.75,0.4123
+I0326,helix laptop oled screen gaming classic m0326,laptop,helix,oled screen|gaming,1016.61,0.3411
+I0327,kestrel camera 4k video waterproof plus m0327,camera,kestrel,4k video|waterproof,1394.34,0.1171
+I0328,daxin coffee maker drip portable lite m0328,coffee maker,daxin,drip|portable,117.5,0.1788
+I0329,yarrow running shoes racing waterproof m0329,running shoes,yarrow,racing|waterproof,84.36,0.7204
+I0330,north smartwatch amoled fitness m0330,smartwatch,north,amoled|fitness,150.59,0.32
+I0331,gable backpack travel minimal m0331,backpack,gable,travel|minimal,69.8,0.2366
+I0332,vanta speaker bluetooth bookshelf max m0332,speaker,vanta,bluetooth|bookshelf,241.29,0.2881
+I0333,quill monitor 4k curved pro m0333,monitor,quill,4k|curved,487.99,0.3263
+I0334,mica keyboard wireless ergonomic max m0334,keyboard,mica,wireless|ergonomic,76.71,0.7299
+I0335,loft tablet drawing stylus m0335,tablet,loft,drawing|stylus,793.63,0.3174
+I0336,grove vacuum pet handheld m0336,vacuum,grove,pet|handheld,483.12,0.5007
+I0337,echelon headphones wireless over ear m0337,headphones,echelon,wireless|over ear,247.52,0.1633
+I0338,woven laptop ultrabook refurbished m0338,laptop,woven,ultrabook|refurbished,968.47,0.7714
+I0339,woven camera 4k video compact max m0339,camera,woven,4k video|compact,711.85,0.8419
+I0340,loft coffee maker portable espresso m0340,coffee maker,loft,portable|espresso,148.33,0.7082
+I0341,rune running shoes waterproof cushioned m0341,running shoes,rune,waterproof|cushioned,45.02,0.0892
+I0342,taro smartwatch amoled gps plus m0342,smartwatch,taro,amoled|gps,119.52,0.3157
+I0343,flint backpack waterproof travel m0343,backpack,flint,waterproof|travel,58.39,0.2074
+I0344,kite speaker bluetooth smart classic m0344,speaker,kite,bluetooth|smart,110.6,0.6089
+I0345,daxin monitor ultrawide portable pro m0345,monitor,daxin,ultrawide|portable,276.35,0.3952
+I0346,iris keyboard ergonomic wireless max m0346,keyboard,iris,ergonomic|wireless,197.41,0.1681
+I0347,mako tablet android kids plus m0347,tablet,mako,android|kids,698.7,0.5954
+I0348,juno vacuum robot hepa lite m0348,vacuum,juno,robot|hepa,288.0,0.6298
+I0349,woven headphones wireless studio plus m0349,headphones,woven,wireless|studio,185.98,0.4809
+I0350,vanta laptop ultrabook 16gb ram max m0350,laptop,vanta,ultrabook|16gb ram,1442.88,0.8425
+I0351,iris camera mirrorless 4k video m0351,camera,iris,mirrorless|4k video,722.41,0.5883
+I0352,fenn coffee maker espresso single serve lite m0352,coffee maker,fenn,espresso|single serve,47.85,0.2063
+I0353,woven running shoes lightweight waterproof m0353,running shoes,woven,lightweight|waterproof,199.62,0.6152
+I0354,helix smartwatch fitness amoled plus m0354,smartwatch,helix,fitness|amoled,237.42,0.557
+I0355,daxin backpack minimal hiking pro m0355,backpack,daxin,minimal|hiking,185.93,0.3715
+I0356,lumen speaker bookshelf bluetooth m0356,speaker,lumen,bookshelf|bluetooth,103.19,0.1633
+I0357,north monitor curved ultrawide max m0357,monitor,north,curved|ultrawide,431.32,0.1725
+I0358,taro keyboard ergonomic mechanical plus m0358,keyboard,taro,ergonomic|mechanical,104.15,0.5472
+I0359,grove tablet drawing android pro m0359,tablet,grove,drawing|android,275.16,0.3507
+I0360,helix vacuum hepa cordless m0360,vacuum,helix,hepa|cordless,438.99,0.6452
+I0361,quill headphones wireless earbud m0361,headphones,quill,wireless|earbud,159.0,0.2618
+I0362,alba laptop refurbished ultrabook m0362,laptop,alba,refurbished|ultrabook,753.39,0.4609
+I0363,kite camera waterproof dslr m0363,camera,kite,waterproof|dslr,1015.67,0.7405
+I0364,rune coffee maker espresso single serve pro m0364,coffee maker,rune,espresso|single serve,257.45,0.4559
+I0365,nexa running shoes cushioned trail pro m0365,running shoes,nexa,cushioned|trail,66.04,0.208
+I0366,opel smartwatch gps solar pro m0366,smartwatch,opel,gps|solar,410.52,0.3069
+I0367,opel backpack laptop minimal pro m0367,backpack,opel,laptop|minimal,106.9,0.7089
+I0368,mica speaker portable party m0368,speaker,mica,portable|party,134.22,0.1624
+I0369,jolt monitor ultrawide 4k m0369,monitor,jolt,ultrawide|4k,430.82,0.5431
+I0370,sable keyboard mechanical wireless lite m0370,keyboard,sable,mechanical|wireless,115.73,0.5864
+I0371,vanta tablet drawing rugged pro m0371,tablet,vanta,drawing|rugged,494.95,0.0807
+I0372,harbor vacuum hepa pet lite m0372,vacuum,harbor,hepa|pet,233.8,0.6916
+I0373,nexa headphones studio earbud m0373,headphones,nexa,studio|earbud,145.99,0.3335
+I0374,helix laptop oled screen 16gb ram max m0374,laptop,helix,oled screen|16gb ram,1019.96,0.4158
+I0375,jolt camera mirrorless dslr m0375,camera,jolt,mirrorless|dslr,531.16,0.379
+I0376,harbor coffee maker grinder portable m0376,coffee maker,harbor,grinder|portable,114.56,0.2406
+I0377,taro running shoes cushioned racing pro m0377,running shoes,taro,cushioned|racing,140.51,0.3224
+I0378,kestrel smartwatch solar amoled m0378,smartwatch,kestrel,solar|amoled,284.15,0.6403
+I0379,mica backpack hiking waterproof lite m0379,backpack,mica,hiking|waterproof,93.11,0.4999
+I0380,ember speaker bookshelf bluetooth m0380,speaker,ember,bookshelf|bluetooth,125.27,0.1915
+I0381,daxin monitor curved gaming lite m0381,monitor,daxin,curved|gaming,340.66,0.3649
+I0382,loft keyboard ergonomic compact classic m0382,keyboard,loft,ergonomic|compact,74.42,0.3375
+I0383,iris tablet android rugged lite m0383,tablet,iris,android|rugged,877.42,0.0823
+I0384,dune vacuum pet handheld m0384,vacuum,dune,pet|handheld,271.46,0.6098
+I0385,mica headphones earbud noise cancelling m0385,headphones,mica,earbud|noise cancelling,283.16,0.5465
+I0386,aurex laptop oled screen ultrabook m0386,laptop,aurex,oled screen|ultrabook,762.38,0.7378
+I0387,indigo camera waterproof compact plus m0387,camera,indigo,waterproof|compact,1233.18,0.6799
+I0388,helix coffee maker portable drip m0388,coffee maker,helix,portable|drip,162.97,0.5703
+I0389,ember running shoes cushioned trail m0389,running shoes,ember,cushioned|trail,251.05,0.7259
+I0390,mako smartwatch gps amoled max m0390,smartwatch,mako,gps|amoled,494.58,0.3852
+I0391,dune backpack travel laptop classic m0391,backpack,dune,travel|laptop,74.88,0.5454
+I0392,kestrel speaker smart portable m0392,speaker,kestrel,smart|portable,194.22,0.2005
+I0393,quill monitor gaming ultrawide m0393,monitor,quill,gaming|ultrawide,772.85,0.6737
+I0394,juno keyboard rgb mechanical m0394,keyboard,juno,rgb|mechanical,119.95,0.4601
+I0395,mako tablet stylus kids max m0395,tablet,mako,stylus|kids,697.74,0.4593
+I0396,cinder vacuum hepa pet lite m0396,vacuum,cinder,hepa|pet,148.1,0.2608
+I0397,flint headphones studio noise cancelling plus m0397,headphones,flint,studio|noise cancelling,162.0,0.5116
+I0398,ember laptop oled screen ultrabook lite m0398,laptop,ember,oled screen|ultrabook,528.83,0.5003
+I0399,iris camera mirrorless dslr classic m0399,camera,iris,mirrorless|dslr,1010.7,0.7032
+I0400,cobalt coffee maker portable grinder plus m0400,coffee maker,cobalt,portable|grinder,152.14,0.514
+I0401,fenn running shoes waterproof cushioned m0401,running shoes,fenn,waterproof|cushioned,88.16,0.1496
+I0402,ember smartwatch heart rate fitness plus m0402,smartwatch,ember,heart rate|fitness,391.7,0.8261
+I0403,grove backpack travel minimal pro m0403,backpack,grove,travel|minimal,100.74,0.7833
+I0404,cinder speaker bluetooth bookshelf classic m0404,speaker,cinder,bluetooth|bookshelf,120.21,0.7436
+I0405,indigo monitor 4k portable m0405,monitor,indigo,4k|portable,330.55,0.2542
+I0406,ember keyboard ergonomic compact m0406,keyboard,ember,ergonomic|compact,129.07,0.2508
+I0407,quill tablet drawing kids m0407,tablet,quill,drawing|kids,843.5,0.6751
+I0408,juno vacuum robot handheld pro m0408,vacuum,juno,robot|handheld,271.29,0.1117
+I0409,ember headphones wireless over ear lite m0409,headphones,ember,wireless|over ear,174.95,0.6581
+I0410,sable laptop refurbished 16gb ram max m0410,laptop,sable,refurbished|16gb ram,1653.68,0.8023
+I0411,gable camera 4k video compact pro m0411,camera,gable,4k video|compact,2252.2,0.4093
+I0412,mica coffee maker espresso drip classic m0412,coffee maker,mica,espresso|drip,238.2,0.7097
+I0413,umbra running shoes cushioned racing m0413,running shoes,umbra,cushioned|racing,144.56,0.2619
+I0414,gable smartwatch solar gps pro m0414,smartwatch,gable,solar|gps,313.67,0.3976
+I0415,kite backpack hiking laptop lite m0415,backpack,kite,hiking|laptop,68.27,0.4617
+I0416,woven speaker smart bookshelf lite m0416,speaker,woven,smart|bookshelf,161.5,0.4043
+I0417,daxin monitor 4k portable m0417,monitor,daxin,4k|portable,337.8,0.8914
+I0418,jolt keyboard compact mechanical m0418,keyboard,jolt,compact|mechanical,102.73,0.3667
+I0419,harbor tablet android drawing max m0419,tablet,harbor,android|drawing,533.1,0.4354
+I0420,grove vacuum hepa handheld m0420,vacuum,grove,hepa|handheld,462.14,0.8394
+I0421,mica headphones noise cancelling earbud max m0421,headphones,mica,noise cancelling|earbud,189.52,0.616
+I0422,quill laptop 16gb ram oled screen lite m0422,laptop,quill,16gb ram|oled screen,1519.99,0.5655
+I0423,rune camera compact 4k video m0423,camera,rune,compact|4k video,752.3,0.2037
+I0424,alba coffee maker espresso single serve pro m0424,coffee maker,alba,espresso|single serve,142.02,0.4006
+I0425,lumen running shoes waterproof racing plus m0425,running shoes,lumen,waterproof|racing,138.19,0.5317
+I0426,quill smartwatch heart rate solar pro m0426,smartwatch,quill,heart rate|solar,717.3,0.4179
+I0427,north backpack laptop travel m0427,backpack,north,laptop|travel,163.21,0.6184
+I0428,cinder speaker portable bluetooth plus m0428,speaker,cinder,portable|bluetooth,147.12,0.0296
+I0429,sable monitor ultrawide gaming m0429,monitor,sable,ultrawide|gaming,439.87,0.123
+I0430,brisk keyboard wireless ergonomic m0430,keyboard,brisk,wireless|ergonomic,81.07,0.6649
+I0431,mica tablet drawing kids classic m0431,tablet,mica,drawing|kids,700.41,0.3988
+I0432,lumen vacuum handheld robot m0432,vacuum,lumen,handheld|robot,274.76,0.7999
+I0433,daxin headphones wireless earbud max m0433,headphones,daxin,wireless|earbud,322.61,0.3073
+I0434,ember laptop 16gb ram ultrabook lite m0434,laptop,ember,16gb ram|ultrabook,1815.3,0.5699
+I0435,grove camera mirrorless compact classic m0435,camera,grove,mirrorless|compact,1858.47,0.7351
+I0436,cobalt coffee maker portable grinder max m0436,coffee maker,cobalt,portable|grinder,190.97,0.2794
+I0437,quill running shoes cushioned lightweight m0437,running shoes,quill,cushioned|lightweight,203.75,0.604
+I0438,sable smartwatch solar heart rate lite m0438,smartwatch,sable,solar|heart rate,252.74,0.2308
+I0439,gable backpack laptop waterproof max m0439,backpack,gable,laptop|waterproof,87.37,0.2112
+I0440,xeno speaker portable bookshelf lite m0440,speaker,xeno,portable|bookshelf,174.66,0.2997
+I0441,fenn monitor curved 4k plus m0441,monitor,fenn,curved|4k,209.62,0.3376
+I0442,yarrow keyboard wireless rgb classic m0442,keyboard,yarrow,wireless|rgb,104.16,0.4982
+I0443,yarrow tablet stylus android m0443,tablet,yarrow,stylus|android,538.95,0.1994
+I0444,indigo vacuum pet handheld max m0444,vacuum,indigo,pet|handheld,299.89,0.6154
+I0445,gable headphones earbud studio plus m0445,headphones,gable,earbud|studio,208.08,0.4049
+I0446,brynn laptop ultrabook gaming max m0446,laptop,brynn,ultrabook|gaming,1039.35,0.3877
+I0447,nexa camera compact mirrorless max m0447,camera,nexa,compact|mirrorless,519.86,0.5382
+I0448,iris coffee maker portable drip m0448,coffee maker,iris,portable|drip,202.08,0.2981
+I0449,opel running shoes trail cushioned plus m0449,running shoes,opel,trail|cushioned,179.41,0.671
+I0450,taro smartwatch heart rate gps m0450,smartwatch,taro,heart rate|gps,215.14,0.4449
+I0451,brynn backpack laptop minimal classic m0451,backpack,brynn,laptop|minimal,117.98,0.1644
+I0452,quill speaker party smart plus m0452,speaker,quill,party|smart,233.54,0.7578
+I0453,gable monitor gaming 4k m0453,monitor,gable,gaming|4k,347.83,0.8513
+I0454,umbra keyboard rgb compact m0454,keyboard,umbra,rgb|compact,109.04,0.2649
+I0455,jolt tablet drawing rugged m0455,tablet,jolt,drawing|rugged,924.59,0.1458
+I0456,daxin vacuum cordless handheld plus m0456,vacuum,daxin,cordless|handheld,438.06,0.45
+I0457,iris headphones wireless earbud m0457,headphones,iris,wireless|earbud,144.2,0.1655
+I0458,nexa laptop ultrabook gaming m0458,laptop,nexa,ultrabook|gaming,848.46,0.4077
+I0459,loft camera waterproof dslr pro m0459,camera,loft,waterproof|dslr,1030.68,0.2978
+I0460,indigo coffee maker drip grinder lite m0460,coffee maker,indigo,drip|grinder,61.08,0.1005
+I0461,cinder running shoes lightweight trail classic m0461,running shoes,cinder,lightweight|trail,115.23,0.3647
+I0462,north smartwatch gps amoled lite m0462,smartwatch,north,gps|amoled,293.56,0.4003
+I0463,dune backpack waterproof minimal lite m0463,backpack,dune,waterproof|minimal,71.7,0.6869
+I0464,vanta speaker party bookshelf plus m0464,speaker,vanta,party|bookshelf,182.16,0.4619
+I0465,echelon monitor curved 4k m0465,monitor,echelon,curved|4k,268.85,0.3847
+I0466,vanta keyboard mechanical compact m0466,keyboard,vanta,mechanical|compact,175.6,0.3954
+I0467,brisk tablet drawing android max m0467,tablet,brisk,drawing|android,265.62,0.1859
+I0468,juno vacuum robot pet classic m0468,vacuum,juno,robot|pet,357.13,0.1382
+I0469,north headphones studio earbud m0469,headphones,north,studio|earbud,133.37,0.6239
+I0470,mica laptop gaming ultrabook classic m0470,laptop,mica,gaming|ultrabook,1903.99,0.9222
+I0471,xeno camera dslr mirrorless m0471,camera,xeno,dslr|mirrorless,433.83,0.3335
+I0472,yarrow coffee maker drip grinder classic m0472,coffee maker,yarrow,drip|grinder,149.92,0.4445
+I0473,aurex running shoes racing cushioned max m0473,running shoes,aurex,racing|cushioned,64.75,0.2535
+I0474,ember smartwatch gps fitness plus m0474,smartwatch,ember,gps|fitness,376.23,0.441
+I0475,kestrel backpack waterproof minimal classic m0475,backpack,kestrel,waterproof|minimal,138.66,0.28
+I0476,xeno speaker bookshelf portable max m0476,speaker,xeno,bookshelf|portable,126.63,0.8123
+I0477,dune monitor curved 4k m0477,monitor,dune,curved|4k,416.19,0.3326
+I0478,taro keyboard ergonomic compact classic m0478,keyboard,taro,ergonomic|compact,96.92,0.8084
+I0479,brynn tablet rugged stylus m0479,tablet,brynn,rugged|stylus,405.98,0.3185
+I0480,cinder vacuum hepa robot m0480,vacuum,cinder,hepa|robot,233.87,0.0983
+I0481,loft headphones noise cancelling earbud m0481,headphones,loft,noise cancelling|earbud,209.91,0.4918
+I0482,juno laptop 16gb ram gaming m0482,laptop,juno,16gb ram|gaming,1122.35,0.294
+I0483,mako camera compact 4k video plus m0483,camera,mako,compact|4k video,487.22,0.4428
+I0484,mako coffee maker grinder single serve plus m0484,coffee maker,mako,grinder|single serve,68.58,0.5934
+I0485,mica running shoes cushioned racing lite m0485,running shoes,mica,cushioned|racing,103.34,0.767
+I0486,woven smartwatch heart rate fitness classic m0486,smartwatch,woven,heart rate|fitness,162.7,0.6849
+I0487,taro backpack minimal hiking m0487,backpack,taro,minimal|hiking,89.53,0.4304
+I0488,helix speaker bookshelf bluetooth lite m0488,speaker,helix,bookshelf|bluetooth,212.73,0.1986
+I0489,quill monitor 4k portable m0489,monitor,quill,4k|portable,441.92,0.3744
+I0490,nexa keyboard wireless rgb pro m0490,keyboard,nexa,wireless|rgb,76.98,0.7282
+I0491,woven tablet android kids pro m0491,tablet,woven,android|kids,442.14,0.4701
+I0492,grove vacuum robot hepa m0492,vacuum,grove,robot|hepa,366.49,0.412
+I0493,kite headphones over ear studio lite m0493,headphones,kite,over ear|studio,142.97,0.3662
+I0494,kestrel laptop ultrabook oled screen max m0494,laptop,kestrel,ultrabook|oled screen,849.27,0.4782
+I0495,brynn camera 4k video waterproof m0495,camera,brynn,4k video|waterproof,552.02,0.163
+I0496,aurex coffee maker espresso grinder lite m0496,coffee maker,aurex,espresso|grinder,169.79,0.5767
+I0497,cobalt running shoes trail lightweight plus m0497,running shoes,cobalt,trail|lightweight,100.09,0.3908
+I0498,brynn smartwatch solar gps m0498,smartwatch,brynn,solar|gps,315.31,0.6523
+I0499,indigo backpack hiking travel max m0499,backpack,indigo,hiking|travel,77.01,0.6905
+I0500,zephyr speaker portable bluetooth classic m0500,speaker,zephyr,portable|bluetooth,130.86,0.2624
+I0501,opel monitor ultrawide 4k m0501,monitor,opel,ultrawide|4k,327.42,0.2321
+I0502,mica keyboard rgb wireless plus m0502,keyboard,mica,rgb|wireless,187.03,0.4957
+I0503,echelon tablet stylus rugged pro m0503,tablet,echelon,stylus|rugged,392.95,0.2428
+I0504,cinder vacuum hepa robot m0504,vacuum,cinder,hepa|robot,215.14,0.7978
+I0505,quill headphones wireless studio m0505,headphones,quill,wireless|studio,115.55,0.5741
+I0506,rune laptop gaming 16gb ram m0506,laptop,rune,gaming|16gb ram,959.37,0.2436
+I0507,vanta camera 4k video mirrorless m0507,camera,vanta,4k video|mirrorless,615.58,0.225
+I0508,mako coffee maker grinder drip m0508,coffee maker,mako,grinder|drip,148.41,0.5706
+I0509,mica running shoes lightweight trail m0509,running shoes,mica,lightweight|trail,129.8,0.472
+I0510,zephyr smartwatch amoled heart rate classic m0510,smartwatch,zephyr,amoled|heart rate,326.39,0.1448
+I0511,grove backpack minimal waterproof m0511,backpack,grove,minimal|waterproof,128.76,0.0837
+I0512,mako speaker bookshelf smart m0512,speaker,mako,bookshelf|smart,117.64,0.5277
+I0513,jolt monitor gaming ultrawide m0513,monitor,jolt,gaming|ultrawide,255.15,0.3383
+I0514,sable keyboard mechanical ergonomic max m0514,keyboard,sable,mechanical|ergonomic,94.21,0.7413
+I0515,harbor tablet android stylus m0515,tablet,harbor,android|stylus,454.91,0.3015
+I0516,mako vacuum hepa robot m0516,vacuum,mako,hepa|robot,286.38,0.3643
+I0517,alba headphones noise cancelling studio m0517,headphones,alba,noise cancelling|studio,246.21,0.167
+I0518,pique laptop gaming 16gb ram m0518,laptop,pique,gaming|16gb ram,1206.85,0.2699
+I0519,cinder camera 4k video mirrorless classic m0519,camera,cinder,4k video|mirrorless,1041.26,0.4865
+I0520,vanta coffee maker espresso single serve m0520,coffee maker,vanta,espresso|single serve,180.51,0.3835
+I0521,kestrel running shoes racing cushioned m0521,running shoes,kestrel,racing|cushioned,138.14,0.8105
+I0522,kestrel smartwatch heart rate amoled lite m0522,smartwatch,kestrel,heart rate|amoled,338.09,0.2894
+I0523,gable backpack minimal travel classic m0523,backpack,gable,minimal|travel,72.3,0.5631
+I0524,sable speaker party portable classic m0524,speaker,sable,party|portable,126.61,0.3112
+I0525,alba monitor curved gaming pro m0525,monitor,alba,curved|gaming,184.73,0.3903
+I0526,echelon keyboard ergonomic rgb classic m0526,keyboard,echelon,ergonomic|rgb,81.12,0.3624
+I0527,mica tablet drawing kids m0527,tablet,mica,drawing|kids,1090.35,0.3026
+I0528,iris vacuum pet cordless max m0528,vacuum,iris,pet|cordless,301.84,0.8255
+I0529,kite headphones over ear studio m0529,headphones,kite,over ear|studio,150.32,0.2428
+I0530,cobalt laptop ultrabook oled screen classic m0530,laptop,cobalt,ultrabook|oled screen,1091.77,0.4847
+I0531,juno camera 4k video mirrorless max m0531,camera,juno,4k video|mirrorless,563.82,0.7568
+I0532,loft coffee maker grinder espresso classic m0532,coffee maker,loft,grinder|espresso,149.22,0.713
+I0533,mica running shoes cushioned waterproof m0533,running shoes,mica,cushioned|waterproof,175.61,0.4651
+I0534,echelon smartwatch heart rate solar lite m0534,smartwatch,echelon,heart rate|solar,167.2,0.9447
+I0535,kite backpack minimal hiking max m0535,backpack,kite,minimal|hiking,74.47,0.4057
+I0536,daxin speaker bookshelf smart pro m0536,speaker,daxin,bookshelf|smart,269.46,0.8969
+I0537,mica monitor ultrawide 4k m0537,monitor,mica,ultrawide|4k,262.88,0.5763
+I0538,helix keyboard wireless compact m0538,keyboard,helix,wireless|compact,67.79,0.5843
+I0539,juno tablet rugged stylus classic m0539,tablet,juno,rugged|stylus,667.67,0.5231
+I0540,north vacuum cordless handheld m0540,vacuum,north,cordless|handheld,327.54,0.6984
+I0541,yarrow headphones wireless noise cancelling pro m0541,headphones,yarrow,wireless|noise cancelling,222.82,0.3954
+I0542,fenn laptop oled screen refurbished max m0542,laptop,fenn,oled screen|refurbished,1013.03,0.3071
+I0543,echelon camera 4k video dslr plus m0543,camera,echelon,4k video|dslr,896.83,0.5332
+I0544,fenn coffee maker portable espresso m0544,coffee maker,fenn,portable|espresso,268.65,0.7367
+I0545,dune running shoes lightweight waterproof classic m0545,running shoes,dune,lightweight|waterproof,316.04,0.2749
+I0546,opel smartwatch heart rate amoled plus m0546,smartwatch,opel,heart rate|amoled,162.95,0.5234
+I0547,indigo backpack travel minimal max m0547,backpack,indigo,travel|minimal,139.5,0.5778
+I0548,echelon speaker bluetooth portable pro m0548,speaker,echelon,bluetooth|portable,402.9,0.3366
+I0549,ember monitor ultrawide curved m0549,monitor,ember,ultrawide|curved,289.08,0.4339
+I0550,lumen keyboard ergonomic rgb m0550,keyboard,lumen,ergonomic|rgb,185.8,0.6522
+I0551,vanta tablet kids stylus m0551,tablet,vanta,kids|stylus,487.17,0.7483
+I0552,aurex vacuum hepa robot plus m0552,vacuum,aurex,hepa|robot,257.47,0.0384
+I0553,quill headphones studio wireless m0553,headphones,quill,studio|wireless,170.75,0.5241
+I0554,grove laptop oled screen gaming pro m0554,laptop,grove,oled screen|gaming,1446.33,0.8726
+I0555,aurex camera mirrorless compact m0555,camera,aurex,mirrorless|compact,935.54,0.6502
+I0556,juno coffee maker espresso grinder m0556,coffee maker,juno,espresso|grinder,76.12,0.4199
+I0557,mako running shoes waterproof lightweight m0557,running shoes,mako,waterproof|lightweight,117.52,0.2603
+I0558,quill smartwatch gps heart rate lite m0558,smartwatch,quill,gps|heart rate,165.06,0.7632
+I0559,alba backpack hiking laptop plus m0559,backpack,alba,hiking|laptop,56.3,0.4272
+I0560,iris speaker party smart plus m0560,speaker,iris,party|smart,224.99,0.4581
+I0561,rune monitor curved ultrawide classic m0561,monitor,rune,curved|ultrawide,194.17,0.2018
+I0562,alba keyboard rgb mechanical lite m0562,keyboard,alba,rgb|mechanical,80.45,0.3342
+I0563,ember tablet android drawing plus m0563,tablet,ember,android|drawing,397.06,0.2571
+I0564,xeno vacuum cordless hepa m0564,vacuum,xeno,cordless|hepa,208.14,0.8339
+I0565,kestrel headphones noise cancelling over ear m0565,headphones,kestrel,noise cancelling|over ear,198.82,0.2695
+I0566,mica laptop 16gb ram ultrabook classic m0566,laptop,mica,16gb ram|ultrabook,1201.12,0.726
+I0567,alba camera compact mirrorless classic m0567,camera,alba,compact|mirrorless,703.71,0.2575
+I0568,mako coffee maker drip grinder m0568,coffee maker,mako,drip|grinder,155.28,0.3618
+I0569,sable running shoes trail cushioned plus m0569,running shoes,sable,trail|cushioned,154.71,0.4351
+I0570,daxin smartwatch solar heart rate m0570,smartwatch,daxin,solar|heart rate,176.95,0.2768
+I0571,quill backpack travel minimal pro m0571,backpack,quill,travel|minimal,78.67,0.4157
+I0572,brynn speaker smart bookshelf classic m0572,speaker,brynn,smart|bookshelf,328.33,0.3414
+I0573,aurex monitor curved portable plus m0573,monitor,aurex,curved|portable,502.46,0.465
+I0574,rune keyboard rgb wireless pro m0574,keyboard,rune,rgb|wireless,106.4,0.3363
+I0575,mica tablet rugged stylus m0575,tablet,mica,rugged|stylus,430.76,0.7802
+I0576,lumen vacuum robot pet classic m0576,vacuum,lumen,robot|pet,366.47,0.3779
+I0577,jolt headphones over ear studio max m0577,headphones,jolt,over ear|studio,112.93,0.4694
+I0578,yarrow laptop oled screen refurbished max m0578,laptop,yarrow,oled screen|refurbished,1437.02,0.5707
+I0579,brynn camera waterproof 4k video m0579,camera,brynn,waterproof|4k video,724.57,0.391
+I0580,gable coffee maker drip grinder lite m0580,coffee maker,gable,drip|grinder,177.36,0.334
+I0581,woven running shoes lightweight waterproof m0581,running shoes,woven,lightweight|waterproof,94.18,0.5572
+I0582,opel smartwatch amoled fitness plus m0582,smartwatch,opel,amoled|fitness,367.98,0.3477
+I0583,mica backpack travel laptop m0583,backpack,mica,travel|laptop,92.56,0.6636
+I0584,indigo speaker bookshelf portable m0584,speaker,indigo,bookshelf|portable,84.21,0.7101
+I0585,rune monitor gaming portable plus m0585,monitor,rune,gaming|portable,510.39,0.433
+I0586,alba keyboard compact ergonomic m0586,keyboard,alba,compact|ergonomic,168.23,0.613
+I0587,jolt tablet stylus rugged max m0587,tablet,jolt,stylus|rugged,726.42,0.8164
+I0588,brynn vacuum hepa pet max m0588,vacuum,brynn,hepa|pet,449.07,0.3303
+I0589,iris headphones noise cancelling studio m0589,headphones,iris,noise cancelling|studio,272.75,0.7485
+I0590,opel laptop ultrabook 16gb ram m0590,laptop,opel,ultrabook|16gb ram,1269.69,0.5511
+I0591,loft camera dslr compact max m0591,camera,loft,dslr|compact,460.26,0.7424
+I0592,dune coffee maker portable grinder classic m0592,coffee maker,dune,portable|grinder,152.01,0.1657
+I0593,fenn running shoes cushioned lightweight max m0593,running shoes,fenn,cushioned|lightweight,185.41,0.3602
+I0594,fenn smartwatch amoled solar m0594,smartwatch,fenn,amoled|solar,183.71,0.2198
+I0595,xeno backpack waterproof hiking plus m0595,backpack,xeno,waterproof|hiking,108.88,0.5329
+I0596,rune speaker bookshelf party pro m0596,speaker,rune,bookshelf|party,284.09,0.3741
+I0597,brynn monitor ultrawide 4k lite m0597,monitor,brynn,ultrawide|4k,407.19,0.4281
+I0598,echelon keyboard rgb mechanical pro m0598,keyboard,echelon,rgb|mechanical,86.21,0.3312
+I0599,gable tablet kids android max m0599,tablet,gable,kids|android,760.63,0.3735
+I0600,juno vacuum pet cordless max m0600,vacuum,juno,pet|cordless,192.95,0.6907
+I0601,kestrel headphones wireless over ear m0601,headphones,kestrel,wireless|over ear,134.16,0.4144
+I0602,gable laptop refurbished 16gb ram plus m0602,laptop,gable,refurbished|16gb ram,1741.05,0.6278
+I0603,vanta camera compact mirrorless m0603,camera,vanta,compact|mirrorless,772.39,0.3396
+I0604,woven coffee maker drip grinder m0604,coffee maker,woven,drip|grinder,353.2,0.88
+I0605,flint running shoes waterproof lightweight pro m0605,running shoes,flint,waterproof|lightweight,159.9,0.2552
+I0606,dune smartwatch solar amoled classic m0606,smartwatch,dune,solar|amoled,359.93,0.566
+I0607,umbra backpack travel hiking m0607,backpack,umbra,travel|hiking,55.05,0.4807
+I0608,brisk speaker bluetooth party max m0608,speaker,brisk,bluetooth|party,116.43,0.515
+I0609,kestrel monitor gaming 4k max m0609,monitor,kestrel,gaming|4k,292.66,0.7647
+I0610,juno keyboard mechanical ergonomic plus m0610,keyboard,juno,mechanical|ergonomic,83.51,0.5193
+I0611,ember tablet kids rugged max m0611,tablet,ember,kids|rugged,491.07,0.501
+I0612,rune vacuum pet hepa lite m0612,vacuum,rune,pet|hepa,357.08,0.0752
+I0613,zephyr headphones wireless noise cancelling max m0613,headphones,zephyr,wireless|noise cancelling,86.17,0.3467
+I0614,daxin laptop 16gb ram gaming classic m0614,laptop,daxin,16gb ram|gaming,1684.82,0.1861
+I0615,loft camera compact 4k video lite m0615,camera,loft,compact|4k video,596.41,0.6831
+I0616,yarrow coffee maker drip espresso classic m0616,coffee maker,yarrow,drip|espresso,295.0,0.3547
+I0617,dune running shoes cushioned waterproof lite m0617,running shoes,dune,cushioned|waterproof,77.79,0.231
+I0618,taro smartwatch fitness solar m0618,smartwatch,taro,fitness|solar,269.62,0.5597
+I0619,alba backpack travel laptop plus m0619,backpack,alba,travel|laptop,200.43,0.2863
+I0620,kestrel speaker smart portable pro m0620,speaker,kestrel,smart|portable,306.75,0.1831
+I0621,jolt monitor gaming portable classic m0621,monitor,jolt,gaming|portable,237.87,0.3957
+I0622,sable keyboard wireless ergonomic m0622,keyboard,sable,wireless|ergonomic,72.7,0.617
+I0623,mica tablet rugged stylus classic m0623,tablet,mica,rugged|stylus,442.69,0.2915
+I0624,loft vacuum cordless hepa pro m0624,vacuum,loft,cordless|hepa,386.22,0.1102
+I0625,iris headphones earbud studio max m0625,headphones,iris,earbud|studio,265.34,0.5454
+I0626,daxin laptop gaming 16gb ram m0626,laptop,daxin,gaming|16gb ram,1628.67,0.468
+I0627,mica camera mirrorless waterproof classic m0627,camera,mica,mirrorless|waterproof,1313.54,0.3136
+I0628,loft coffee maker espresso single serve max m0628,coffee maker,loft,espresso|single serve,110.74,0.5744
+I0629,zephyr running shoes cushioned trail lite m0629,running shoes,zephyr,cushioned|trail,82.35,0.4838
+I0630,dune smartwatch solar heart rate max m0630,smartwatch,dune,solar|heart rate,198.81,0.3276
+I0631,alba backpack hiking laptop lite m0631,backpack,alba,hiking|laptop,79.37,0.1333
+I0632,yarrow speaker bluetooth smart m0632,speaker,yarrow,bluetooth|smart,172.02,0.385
+I0633,harbor monitor portable 4k max m0633,monitor,harbor,portable|4k,351.24,0.2204
+I0634,grove keyboard ergonomic compact lite m0634,keyboard,grove,ergonomic|compact,134.09,0.4385
+I0635,aurex tablet drawing rugged max m0635,tablet,aurex,drawing|rugged,399.54,0.2517
+I0636,harbor vacuum handheld pet m0636,vacuum,harbor,handheld|pet,288.12,0.3247
+I0637,zephyr headphones studio earbud lite m0637,headphones,zephyr,studio|earbud,176.24,0.2807
+I0638,cinder laptop refurbished ultrabook m0638,laptop,cinder,refurbished|ultrabook,1550.33,0.5303
+I0639,jolt camera mirrorless 4k video plus m0639,camera,jolt,mirrorless|4k video,1130.75,0.4994
+I0640,brisk coffee maker portable single serve m0640,coffee maker,brisk,portable|single serve,233.75,0.5273
+I0641,indigo running shoes cushioned racing m0641,running shoes,indigo,cushioned|racing,72.13,0.6153
+I0642,mako smartwatch solar gps lite m0642,smartwatch,mako,solar|gps,251.89,0.1997
+I0643,umbra backpack laptop minimal max m0643,backpack,umbra,laptop|minimal,56.94,0.322
+I0644,pique speaker party bluetooth pro m0644,speaker,pique,party|bluetooth,176.41,0.215
+I0645,vanta monitor 4k ultrawide max m0645,monitor,vanta,4k|ultrawide,178.34,0.2554
+I0646,fenn keyboard ergonomic wireless lite m0646,keyboard,fenn,ergonomic|wireless,141.8,0.1146
+I0647,ember tablet drawing stylus pro m0647,tablet,ember,drawing|stylus,509.7,0.2593
+I0648,vanta vacuum hepa handheld m0648,vacuum,vanta,hepa|handheld,280.42,0.564
+I0649,pique headphones studio over ear m0649,headphones,pique,studio|over ear,223.1,0.5548
+I0650,flint laptop refurbished oled screen m0650,laptop,flint,refurbished|oled screen,1175.36,0.496
+I0651,harbor camera 4k video mirrorless pro m0651,camera,harbor,4k video|mirrorless,1029.89,0.7678
+I0652,kite coffee maker portable single serve max m0652,coffee maker,kite,portable|single serve,171.38,0.3003
+I0653,opel running shoes racing trail max m0653,running shoes,opel,racing|trail,112.33,0.3845
+I0654,indigo smartwatch heart rate fitness m0654,smartwatch,indigo,heart rate|fitness,250.71,0.8051
+I0655,grove backpack waterproof laptop m0655,backpack,grove,waterproof|laptop,59.41,0.6821
+I0656,north speaker bluetooth party m0656,speaker,north,bluetooth|party,103.98,0.42
+I0657,pique monitor portable curved max m0657,monitor,pique,portable|curved,300.52,0.6097
+I0658,north keyboard ergonomic wireless m0658,keyboard,north,ergonomic|wireless,79.06,0.6136
+I0659,cinder tablet stylus kids classic m0659,tablet,cinder,stylus|kids,577.76,0.5277
+I0660,lumen vacuum handheld hepa max m0660,vacuum,lumen,handheld|hepa,258.88,0.6549
+I0661,opel headphones earbud wireless classic m0661,headphones,opel,earbud|wireless,130.07,0.5086
+I0662,umbra laptop oled screen gaming m0662,laptop,umbra,oled screen|gaming,1450.52,0.7662
+I0663,sable camera waterproof mirrorless m0663,camera,sable,waterproof|mirrorless,1254.53,0.5367
+I0664,cobalt coffee maker portable grinder pro m0664,coffee maker,cobalt,portable|grinder,127.03,0.1677
+I0665,fenn running shoes waterproof trail lite m0665,running shoes,fenn,waterproof|trail,103.18,0.7824
+I0666,echelon smartwatch heart rate solar m0666,smartwatch,echelon,heart rate|solar,157.49,0.228
+I0667,mako backpack travel hiking pro m0667,backpack,mako,travel|hiking,74.39,0.5567
+I0668,mica speaker portable bookshelf m0668,speaker,mica,portable|bookshelf,99.32,0.2703
+I0669,sable monitor gaming portable m0669,monitor,sable,gaming|portable,521.44,0.4313
+I0670,umbra keyboard compact wireless lite m0670,keyboard,umbra,compact|wireless,83.84,0.078
+I0671,flint tablet android drawing pro m0671,tablet,flint,android|drawing,453.09,0.3178
+I0672,north vacuum handheld hepa m0672,vacuum,north,handheld|hepa,802.39,0.4731
+I0673,grove headphones over ear studio m0673,headphones,grove,over ear|studio,204.3,0.6322
+I0674,juno laptop ultrabook refurbished m0674,laptop,juno,ultrabook|refurbished,943.55,0.583
+I0675,xeno camera mirrorless waterproof m0675,camera,xeno,mirrorless|waterproof,507.13,0.3396
+I0676,zephyr coffee maker grinder single serve classic m0676,coffee maker,zephyr,grinder|single serve,171.49,0.7109
+I0677,juno running shoes waterproof cushioned m0677,running shoes,juno,waterproof|cushioned,93.54,0.2154
+I0678,brynn smartwatch amoled fitness max m0678,smartwatch,brynn,amoled|fitness,218.05,0.6284
+I0679,cobalt backpack travel hiking m0679,backpack,cobalt,travel|hiking,62.18,0.54
+I0680,rune speaker portable bluetooth plus m0680,speaker,rune,portable|bluetooth,135.37,0.3522
+I0681,kite monitor ultrawide 4k max m0681,monitor,kite,ultrawide|4k,624.3,0.6487
+I0682,north keyboard mechanical rgb max m0682,keyboard,north,mechanical|rgb,212.88,0.8521
+I0683,lumen tablet stylus kids max m0683,tablet,lumen,stylus|kids,530.31,0.2869
+I0684,aurex vacuum pet cordless m0684,vacuum,aurex,pet|cordless,325.76,0.3877
+I0685,alba headphones studio over ear classic m0685,headphones,alba,studio|over ear,143.45,0.0924
+I0686,alba laptop gaming refurbished m0686,laptop,alba,gaming|refurbished,883.97,0.5713
+I0687,helix camera waterproof 4k video m0687,camera,helix,waterproof|4k video,405.69,0.3141
+I0688,fenn coffee maker grinder single serve plus m0688,coffee maker,fenn,grinder|single serve,97.47,0.5407
+I0689,echelon running shoes trail waterproof pro m0689,running shoes,echelon,trail|waterproof,171.54,0.3665
+I0690,north smartwatch heart rate gps classic m0690,smartwatch,north,heart rate|gps,300.16,0.9244
+I0691,helix backpack minimal hiking max m0691,backpack,helix,minimal|hiking,73.76,0.5081
+I0692,yarrow speaker party bookshelf classic m0692,speaker,yarrow,party|bookshelf,123.61,0.1741
+I0693,pique monitor ultrawide portable plus m0693,monitor,pique,ultrawide|portable,360.32,0.7176
+I0694,opel keyboard ergonomic wireless m0694,keyboard,opel,ergonomic|wireless,123.11,0.1282
+I0695,iris tablet drawing rugged m0695,tablet,iris,drawing|rugged,607.25,0.1915
+I0696,cinder vacuum robot hepa classic m0696,vacuum,cinder,robot|hepa,261.93,0.2573
+I0697,vanta headphones studio wireless m0697,headphones,vanta,studio|wireless,254.38,0.4319
+I0698,mica laptop oled screen gaming plus m0698,laptop,mica,oled screen|gaming,1523.99,0.1655
+I0699,cinder camera dslr compact m0699,camera,cinder,dslr|compact,870.86,0.4556
+I0700,kestrel coffee maker portable single serve classic m0700,coffee maker,kestrel,portable|single serve,113.69,0.1106
+I0701,harbor running shoes cushioned lightweight lite m0701,running shoes,harbor,cushioned|lightweight,103.87,0.4963
+I0702,brisk smartwatch solar gps plus m0702,smartwatch,brisk,solar|gps,220.24,0.1681
+I0703,fenn backpack minimal waterproof pro m0703,backpack,fenn,minimal|waterproof,49.77,0.4207
+I0704,nexa speaker bookshelf portable pro m0704,speaker,nexa,bookshelf|portable,308.37,0.3483
+I0705,ember monitor ultrawide 4k m0705,monitor,ember,ultrawide|4k,256.39,0.2997
+I0706,flint keyboard ergonomic rgb plus m0706,keyboard,flint,ergonomic|rgb,51.86,0.4233
+I0707,mako tablet android drawing max m0707,tablet,mako,android|drawing,485.6,0.0568
+I0708,cinder vacuum pet hepa m0708,vacuum,cinder,pet|hepa,243.26,0.3893
+I0709,mako headphones noise cancelling studio m0709,headphones,mako,noise cancelling|studio,273.68,0.5084
+I0710,quill laptop gaming oled screen max m0710,laptop,quill,gaming|oled screen,1375.09,0.4028
+I0711,juno camera compact dslr classic m0711,camera,juno,compact|dslr,910.9,0.2897
+I0712,daxin coffee maker single serve drip plus m0712,coffee maker,daxin,single serve|drip,203.14,0.0613
+I0713,jolt running shoes lightweight waterproof classic m0713,running shoes,jolt,lightweight|waterproof,97.23,0.1635
+I0714,opel smartwatch solar amoled max m0714,smartwatch,opel,solar|amoled,355.65,0.0505
+I0715,brisk backpack hiking minimal pro m0715,backpack,brisk,hiking|minimal,75.49,0.1584
+I0716,loft speaker bluetooth smart m0716,speaker,loft,bluetooth|smart,168.27,0.2871
+I0717,brynn monitor 4k gaming m0717,monitor,brynn,4k|gaming,276.92,0.3456
+I0718,grove keyboard ergonomic compact pro m0718,keyboard,grove,ergonomic|compact,127.57,0.7037
+I0719,juno tablet drawing stylus max m0719,tablet,juno,drawing|stylus,844.45,0.8515
+I0720,xeno vacuum pet cordless m0720,vacuum,xeno,pet|cordless,533.07,0.3061
+I0721,north headphones studio over ear lite m0721,headphones,north,studio|over ear,277.59,0.5072
+I0722,kite laptop 16gb ram refurbished max m0722,laptop,kite,16gb ram|refurbished,920.09,0.5492
+I0723,iris camera mirrorless 4k video m0723,camera,iris,mirrorless|4k video,1112.57,0.4388
+I0724,zephyr coffee maker drip single serve plus m0724,coffee maker,zephyr,drip|single serve,202.79,0.0686
+I0725,fenn running shoes cushioned trail plus m0725,running shoes,fenn,cushioned|trail,249.08,0.6225
+I0726,brisk smartwatch heart rate gps m0726,smartwatch,brisk,heart rate|gps,269.34,0.4228
+I0727,ember backpack waterproof travel classic m0727,backpack,ember,waterproof|travel,75.41,0.3761
+I0728,lumen speaker bookshelf smart m0728,speaker,lumen,bookshelf|smart,308.52,0.6013
+I0729,umbra monitor 4k portable classic m0729,monitor,umbra,4k|portable,483.22,0.3001
+I0730,grove keyboard wireless rgb m0730,keyboard,grove,wireless|rgb,132.3,0.0983
+I0731,umbra tablet kids android max m0731,tablet,umbra,kids|android,441.7,0.3306
+I0732,echelon vacuum robot hepa plus m0732,vacuum,echelon,robot|hepa,195.66,0.4048
+I0733,fenn headphones studio earbud pro m0733,headphones,fenn,studio|earbud,189.04,0.228
+I0734,opel laptop 16gb ram gaming pro m0734,laptop,opel,16gb ram|gaming,918.87,0.3525
+I0735,juno camera waterproof mirrorless m0735,camera,juno,waterproof|mirrorless,751.25,0.6957
+I0736,fenn coffee maker single serve grinder m0736,coffee maker,fenn,single serve|grinder,117.29,0.1732
+I0737,loft running shoes racing waterproof lite m0737,running shoes,loft,racing|waterproof,179.43,0.685
+I0738,dune smartwatch gps heart rate m0738,smartwatch,dune,gps|heart rate,297.9,0.6138
+I0739,gable backpack minimal hiking m0739,backpack,gable,minimal|hiking,110.62,0.5939
+I0740,woven speaker portable party classic m0740,speaker,woven,portable|party,91.15,0.3554
+I0741,dune monitor portable 4k m0741,monitor,dune,portable|4k,531.67,0.2971
+I0742,woven keyboard wireless mechanical m0742,keyboard,woven,wireless|mechanical,90.97,0.4094
+I0743,helix tablet drawing kids m0743,tablet,helix,drawing|kids,630.13,0.8965
+I0744,north vacuum cordless hepa lite m0744,vacuum,north,cordless|hepa,398.84,0.7709
+I0745,yarrow headphones studio wireless plus m0745,headphones,yarrow,studio|wireless,105.88,0.2077
+I0746,quill laptop ultrabook 16gb ram classic m0746,laptop,quill,ultrabook|16gb ram,1235.52,0.6121
+I0747,dune camera 4k video mirrorless max m0747,camera,dune,4k video|mirrorless,1131.57,0.4885
+I0748,sable coffee maker espresso drip lite m0748,coffee maker,sable,espresso|drip,180.54,0.3301
+I0749,jolt running shoes cushioned racing m0749,running shoes,jolt,cushioned|racing,102.49,0.1211
+I0750,quill smartwatch amoled heart rate m0750,smartwatch,quill,amoled|heart rate,509.42,0.2604
+I0751,mica backpack waterproof laptop lite m0751,backpack,mica,waterproof|laptop,109.53,0.3915
+I0752,alba speaker portable party m0752,speaker,alba,portable|party,94.02,0.5468
+I0753,harbor monitor portable gaming max m0753,monitor,harbor,portable|gaming,332.54,0.5366
+I0754,grove keyboard compact ergonomic plus m0754,keyboard,grove,compact|ergonomic,62.43,0.2589
+I0755,opel tablet kids stylus m0755,tablet,opel,kids|stylus,831.51,0.4554
+I0756,indigo vacuum cordless pet classic m0756,vacuum,indigo,cordless|pet,333.36,0.8881
+I0757,jolt headphones over ear studio plus m0757,headphones,jolt,over ear|studio,177.99,0.442
+I0758,cobalt laptop oled screen refurbished m0758,laptop,cobalt,oled screen|refurbished,1563.36,0.2614
+I0759,pique camera compact 4k video max m0759,camera,pique,compact|4k video,464.09,0.269
+I0760,mica coffee maker drip espresso pro m0760,coffee maker,mica,drip|espresso,182.82,0.7233
+I0761,pique running shoes lightweight trail max m0761,running shoes,pique,lightweight|trail,165.39,0.3411
+I0762,daxin smartwatch heart rate gps m0762,smartwatch,daxin,heart rate|gps,419.35,0.2145
+I0763,north backpack minimal laptop m0763,backpack,north,minimal|laptop,59.5,0.2348
+I0764,lumen speaker bluetooth party m0764,speaker,lumen,bluetooth|party,183.61,0.2887
+I0765,woven monitor gaming ultrawide pro m0765,monitor,woven,gaming|ultrawide,691.32,0.2342
+I0766,mako keyboard wireless mechanical lite m0766,keyboard,mako,wireless|mechanical,99.75,0.5872
+I0767,umbra tablet rugged kids m0767,tablet,umbra,rugged|kids,749.45,0.4804
+I0768,nexa vacuum cordless hepa max m0768,vacuum,nexa,cordless|hepa,463.73,0.2044
+I0769,opel headphones wireless earbud lite m0769,headphones,opel,wireless|earbud,298.91,0.1362
+I0770,juno laptop 16gb ram gaming lite m0770,laptop,juno,16gb ram|gaming,1634.71,0.1686
+I0771,woven camera mirrorless waterproof m0771,camera,woven,mirrorless|waterproof,542.14,0.3106
+I0772,yarrow coffee maker espresso portable classic m0772,coffee maker,yarrow,espresso|portable,137.56,0.3275
+I0773,brisk running shoes waterproof racing plus m0773,running shoes,brisk,waterproof|racing,101.29,0.3733
+I0774,cinder smartwatch amoled heart rate m0774,smartwatch,cinder,amoled|heart rate,145.11,0.4646
+I0775,cinder backpack travel hiking m0775,backpack,cinder,travel|hiking,142.3,0.4039
+I0776,flint speaker party bluetooth m0776,speaker,flint,party|bluetooth,145.51,0.3406
+I0777,echelon monitor portable 4k m0777,monitor,echelon,portable|4k,423.84,0.1337
+I0778,dune keyboard rgb compact lite m0778,keyboard,dune,rgb|compact,98.0,0.4609
+I0779,alba tablet android rugged max m0779,tablet,alba,android|rugged,563.46,0.6832
+I0780,loft vacuum robot pet m0780,vacuum,loft,robot|pet,394.3,0.1928
+I0781,iris headphones noise cancelling studio pro m0781,headphones,iris,noise cancelling|studio,141.92,0.6681
+I0782,xeno laptop refurbished 16gb ram pro m0782,laptop,xeno,refurbished|16gb ram,1452.03,0.4025
+I0783,grove camera 4k video compact lite m0783,camera,grove,4k video|compact,457.19,0.7557
+I0784,indigo coffee maker espresso grinder lite m0784,coffee maker,indigo,espresso|grinder,177.4,0.6455
+I0785,cobalt running shoes cushioned lightweight pro m0785,running shoes,cobalt,cushioned|lightweight,107.66,0.112
+I0786,indigo smartwatch amoled heart rate max m0786,smartwatch,indigo,amoled|heart rate,201.88,0.8358
+I0787,juno backpack laptop hiking m0787,backpack,juno,laptop|hiking,79.88,0.649
+I0788,cobalt speaker party bookshelf lite m0788,speaker,cobalt,party|bookshelf,363.48,0.8477
+I0789,quill monitor 4k curved m0789,monitor,quill,4k|curved,264.81,0.3265
+I0790,brynn keyboard compact wireless max m0790,keyboard,brynn,compact|wireless,153.39,0.5429
+I0791,mako tablet stylus kids m0791,tablet,mako,stylus|kids,516.72,0.4052
+I0792,umbra vacuum robot cordless pro m0792,vacuum,umbra,robot|cordless,229.08,0.4136
+I0793,cinder headphones studio earbud max m0793,headphones,cinder,studio|earbud,238.72,0.4285
+I0794,brisk laptop refurbished gaming plus m0794,laptop,brisk,refurbished|gaming,1364.41,0.5547
+I0795,loft camera compact waterproof m0795,camera,loft,compact|waterproof,773.41,0.1429
+I0796,mica coffee maker single serve espresso plus m0796,coffee maker,mica,single serve|espresso,186.61,0.3854
+I0797,cinder running shoes trail racing m0797,running shoes,cinder,trail|racing,240.34,0.5413
+I0798,kestrel smartwatch amoled fitness pro m0798,smartwatch,kestrel,amoled|fitness,268.91,0.5194
+I0799,indigo backpack waterproof minimal m0799,backpack,indigo,waterproof|minimal,38.5,0.4821
+I0800,yarrow speaker bookshelf portable m0800,speaker,yarrow,bookshelf|portable,127.73,0.7579
+I0801,juno monitor 4k ultrawide max m0801,monitor,juno,4k|ultrawide,259.82,0.1658
+I0802,gable keyboard ergonomic mechanical pro m0802,keyboard,gable,ergonomic|mechanical,123.13,0.705
+I0803,north tablet kids android plus m0803,tablet,north,kids|android,347.68,0.6057
+I0804,opel vacuum handheld pet m0804,vacuum,opel,handheld|pet,437.06,0.5419
+I0805,brisk headphones over ear wireless lite m0805,headphones,brisk,over ear|wireless,234.4,0.63
+I0806,jolt laptop 16gb ram oled screen max m0806,laptop,jolt,16gb ram|oled screen,941.89,0.0655
+I0807,indigo camera 4k video mirrorless m0807,camera,indigo,4k video|mirrorless,445.81,0.5498
+I0808,quill coffee maker portable single serve max m0808,coffee maker,quill,portable|single serve,134.55,0.3728
+I0809,nexa running shoes racing cushioned pro m0809,running shoes,nexa,racing|cushioned,129.59,0.3627
+I0810,cobalt smartwatch amoled solar plus m0810,smartwatch,cobalt,amoled|solar,227.1,0.5352
+I0811,cobalt backpack hiking laptop m0811,backpack,cobalt,hiking|laptop,56.12,0.4588
+I0812,brisk speaker bluetooth smart max m0812,speaker,brisk,bluetooth|smart,127.97,0.3245
+I0813,nexa monitor gaming 4k classic m0813,monitor,nexa,gaming|4k,427.1,0.3454
+I0814,iris keyboard ergonomic wireless lite m0814,keyboard,iris,ergonomic|wireless,97.0,0.2914
+I0815,mako tablet stylus android m0815,tablet,mako,stylus|android,857.1,0.3852
+I0816,mica vacuum hepa cordless classic m0816,vacuum,mica,hepa|cordless,487.87,0.4494
+I0817,dune headphones noise cancelling over ear classic m0817,headphones,dune,noise cancelling|over ear,280.6,0.1601
+I0818,loft laptop oled screen gaming pro m0818,laptop,loft,oled screen|gaming,1042.27,0.4371
+I0819,zephyr camera waterproof dslr classic m0819,camera,zephyr,waterproof|dslr,699.62,0.4194
+I0820,cobalt coffee maker grinder portable m0820,coffee maker,cobalt,grinder|portable,146.8,0.4762
+I0821,harbor running shoes waterproof racing pro m0821,running shoes,harbor,waterproof|racing,146.76,0.6429
+I0822,north smartwatch gps solar m0822,smartwatch,north,gps|solar,262.24,0.3287
+I0823,quill backpack hiking laptop plus m0823,backpack,quill,hiking|laptop,107.4,0.6647
+I0824,quill speaker bluetooth bookshelf pro m0824,speaker,quill,bluetooth|bookshelf,150.58,0.6205
+I0825,alba monitor curved portable m0825,monitor,alba,curved|portable,363.95,0.4617
+I0826,cobalt keyboard wireless mechanical plus m0826,keyboard,cobalt,wireless|mechanical,71.76,0.7177
+I0827,flint tablet rugged drawing plus m0827,tablet,flint,rugged|drawing,447.07,0.3654
+I0828,juno vacuum hepa cordless m0828,vacuum,juno,hepa|cordless,272.88,0.309
+I0829,vanta headphones earbud over ear pro m0829,headphones,vanta,earbud|over ear,137.6,0.604
+I0830,fenn laptop 16gb ram refurbished m0830,laptop,fenn,16gb ram|refurbished,1372.61,0.2761
+I0831,zephyr camera 4k video waterproof m0831,camera,zephyr,4k video|waterproof,523.08,0.3548
+I0832,cobalt coffee maker grinder espresso lite m0832,coffee maker,cobalt,grinder|espresso,217.43,0.2723
+I0833,mako running shoes cushioned racing max m0833,running shoes,mako,cushioned|racing,116.51,0.5493
+I0834,harbor smartwatch gps solar pro m0834,smartwatch,harbor,gps|solar,150.5,0.3643
+I0835,harbor backpack minimal laptop m0835,backpack,harbor,minimal|laptop,81.29,0.4992
+I0836,nexa speaker bluetooth party max m0836,speaker,nexa,bluetooth|party,93.84,0.4061
+I0837,fenn monitor ultrawide 4k m0837,monitor,fenn,ultrawide|4k,223.04,0.3506
+I0838,woven keyboard compact rgb m0838,keyboard,woven,compact|rgb,141.3,0.2286
+I0839,gable tablet drawing stylus m0839,tablet,gable,drawing|stylus,487.98,0.1683
+I0840,brisk vacuum robot cordless classic m0840,vacuum,brisk,robot|cordless,166.56,0.5706
+I0841,fenn headphones wireless earbud max m0841,headphones,fenn,wireless|earbud,155.87,0.2145
+I0842,brisk laptop refurbished ultrabook m0842,laptop,brisk,refurbished|ultrabook,851.72,0.4671
+I0843,harbor camera 4k video waterproof plus m0843,camera,harbor,4k video|waterproof,1006.99,0.2108
+I0844,cinder coffee maker drip grinder classic m0844,coffee maker,cinder,drip|grinder,162.56,0.4894
+I0845,quill running shoes trail cushioned m0845,running shoes,quill,trail|cushioned,76.49,0.4089
+I0846,iris smartwatch heart rate fitness m0846,smartwatch,iris,heart rate|fitness,285.4,0.2785
+I0847,grove backpack hiking travel max m0847,backpack,grove,hiking|travel,125.64,0.3925
+I0848,cinder speaker portable smart plus m0848,speaker,cinder,portable|smart,280.54,0.8283
+I0849,nexa monitor ultrawide portable max m0849,monitor,nexa,ultrawide|portable,352.69,0.1593
+I0850,harbor keyboard rgb wireless m0850,keyboard,harbor,rgb|wireless,99.57,0.3787
+I0851,dune tablet kids android m0851,tablet,dune,kids|android,636.3,0.5409
+I0852,juno vacuum handheld hepa m0852,vacuum,juno,handheld|hepa,257.34,0.3721
+I0853,sable headphones studio earbud pro m0853,headphones,sable,studio|earbud,124.67,0.2625
+I0854,juno laptop ultrabook 16gb ram m0854,laptop,juno,ultrabook|16gb ram,1158.35,0.0273
+I0855,pique camera compact dslr m0855,camera,pique,compact|dslr,577.9,0.7438
+I0856,xeno coffee maker grinder drip m0856,coffee maker,xeno,grinder|drip,70.78,0.8662
+I0857,nexa running shoes racing waterproof m0857,running shoes,nexa,racing|waterproof,119.86,0.3702
+I0858,rune smartwatch gps amoled m0858,smartwatch,rune,gps|amoled,296.71,0.3644
+I0859,fenn backpack minimal hiking max m0859,backpack,fenn,minimal|hiking,67.55,0.2079
+I0860,dune speaker portable smart m0860,speaker,dune,portable|smart,178.99,0.6471
+I0861,vanta monitor 4k curved m0861,monitor,vanta,4k|curved,377.9,0.8794
+I0862,fenn keyboard mechanical ergonomic m0862,keyboard,fenn,mechanical|ergonomic,177.02,0.5001
+I0863,brisk tablet stylus kids plus m0863,tablet,brisk,stylus|kids,413.46,0.7282
+I0864,woven vacuum robot hepa pro m0864,vacuum,woven,robot|hepa,251.57,0.1504
+I0865,opel headphones earbud noise cancelling plus m0865,headphones,opel,earbud|noise cancelling,266.96,0.2651
+I0866,gable laptop gaming oled screen pro m0866,laptop,gable,gaming|oled screen,674.13,0.2334
+I0867,xeno camera waterproof compact pro m0867,camera,xeno,waterproof|compact,1192.34,0.7203
+I0868,woven coffee maker grinder espresso lite m0868,coffee maker,woven,grinder|espresso,172.79,0.351
+I0869,flint running shoes racing lightweight m0869,running shoes,flint,racing|lightweight,146.53,0.5216
+I0870,helix smartwatch solar gps m0870,smartwatch,helix,solar|gps,272.49,0.2234
+I0871,mako backpack minimal laptop lite m0871,backpack,mako,minimal|laptop,63.49,0.2839
+I0872,zephyr speaker portable bookshelf classic m0872,speaker,zephyr,portable|bookshelf,118.64,0.3365
+I0873,cobalt monitor gaming curved lite m0873,monitor,cobalt,gaming|curved,221.51,0.7026
+I0874,indigo keyboard compact ergonomic plus m0874,keyboard,indigo,compact|ergonomic,72.87,0.6781
+I0875,gable tablet drawing stylus pro m0875,tablet,gable,drawing|stylus,624.88,0.4525
+I0876,lumen vacuum cordless hepa max m0876,vacuum,lumen,cordless|hepa,257.29,0.1367
+I0877,sable headphones earbud over ear lite m0877,headphones,sable,earbud|over ear,189.25,0.8779
+I0878,xeno laptop 16gb ram ultrabook plus m0878,laptop,xeno,16gb ram|ultrabook,884.21,0.0979
+I0879,woven camera waterproof mirrorless lite m0879,camera,woven,waterproof|mirrorless,1027.6,0.495
+I0880,helix coffee maker portable drip m0880,coffee maker,helix,portable|drip,141.15,0.7962
+I0881,yarrow running shoes trail cushioned m0881,running shoes,yarrow,trail|cushioned,137.63,0.3526
+I0882,dune smartwatch amoled heart rate pro m0882,smartwatch,dune,amoled|heart rate,238.13,0.1073
+I0883,fenn backpack minimal laptop m0883,backpack,fenn,minimal|laptop,76.61,0.5641
+I0884,iris speaker bluetooth portable pro m0884,speaker,iris,bluetooth|portable,145.14,0.3709
+I0885,taro monitor portable curved m0885,monitor,taro,portable|curved,358.07,0.0595
+I0886,flint keyboard rgb compact pro m0886,keyboard,flint,rgb|compact,143.11,0.7028
+I0887,quill tablet drawing android pro m0887,tablet,quill,drawing|android,414.96,0.1737
+I0888,nexa vacuum robot pet m0888,vacuum,nexa,robot|pet,217.62,0.3736
+I0889,umbra headphones noise cancelling earbud m0889,headphones,umbra,noise cancelling|earbud,226.21,0.783
+I0890,opel laptop 16gb ram refurbished m0890,laptop,opel,16gb ram|refurbished,689.34,0.1688
+I0891,dune camera dslr 4k video m0891,camera,dune,dslr|4k video,861.83,0.2735
+I0892,juno coffee maker drip portable classic m0892,coffee maker,juno,drip|portable,298.42,0.5052
+I0893,dune running shoes lightweight racing plus m0893,running shoes,dune,lightweight|racing,103.16,0.612
+I0894,jolt smartwatch gps fitness plus m0894,smartwatch,jolt,gps|fitness,299.34,0.2502
+I0895,quill backpack hiking travel plus m0895,backpack,quill,hiking|travel,117.53,0.5842
+I0896,brynn speaker smart portable plus m0896,speaker,brynn,smart|portable,175.91,0.4348
+I0897,opel monitor gaming 4k m0897,monitor,opel,gaming|4k,267.88,0.0799
+I0898,yarrow keyboard compact wireless m0898,keyboard,yarrow,compact|wireless,67.19,0.7268
+I0899,helix tablet rugged stylus m0899,tablet,helix,rugged|stylus,666.98,0.6437
+I0900,quill vacuum hepa handheld plus m0900,vacuum,quill,hepa|handheld,222.93,0.306
+I0901,daxin headphones over ear wireless lite m0901,headphones,daxin,over ear|wireless,126.82,0.6393
+I0902,pique laptop refurbished ultrabook m0902,laptop,pique,refurbished|ultrabook,1846.68,0.5628
+I0903,pique camera 4k video mirrorless lite m0903,camera,pique,4k video|mirrorless,641.39,0.4149
+I0904,loft coffee maker espresso portable m0904,coffee maker,loft,espresso|portable,144.78,0.6224
+I0905,dune running shoes waterproof racing m0905,running shoes,dune,waterproof|racing,84.36,0.4596
+I0906,dune smartwatch gps fitness lite m0906,smartwatch,dune,gps|fitness,173.44,0.2192
+I0907,indigo backpack travel laptop m0907,backpack,indigo,travel|laptop,111.87,0.6843
+I0908,lumen speaker party bookshelf m0908,speaker,lumen,party|bookshelf,194.81,0.6696
+I0909,gable monitor portable gaming max m0909,monitor,gable,portable|gaming,449.28,0.7778
+I0910,kite keyboard compact rgb pro m0910,keyboard,kite,compact|rgb,69.07,0.4385
+I0911,brisk tablet android drawing m0911,tablet,brisk,android|drawing,465.58,0.681
+I0912,jolt vacuum robot handheld lite m0912,vacuum,jolt,robot|handheld,195.34,0.3134
+I0913,ember headphones wireless studio lite m0913,headphones,ember,wireless|studio,206.26,0.174
+I0914,vanta laptop refurbished ultrabook m0914,laptop,vanta,refurbished|ultrabook,1263.71,0.4881
+I0915,nexa camera mirrorless dslr plus m0915,camera,nexa,mirrorless|dslr,521.01,0.3151
+I0916,flint coffee maker espresso portable max m0916,coffee maker,flint,espresso|portable,171.35,0.2972
+I0917,grove running shoes cushioned trail m0917,running shoes,grove,cushioned|trail,132.08,0.3805
+I0918,lumen smartwatch fitness solar m0918,smartwatch,lumen,fitness|solar,222.5,0.8267
+I0919,fenn backpack hiking laptop m0919,backpack,fenn,hiking|laptop,51.1,0.1983
+I0920,brynn speaker smart portable classic m0920,speaker,brynn,smart|portable,139.6,0.6625
+I0921,quill monitor curved portable classic m0921,monitor,quill,curved|portable,302.63,0.4645
+I0922,ember keyboard ergonomic compact m0922,keyboard,ember,ergonomic|compact,91.06,0.4062
+I0923,taro tablet kids rugged pro m0923,tablet,taro,kids|rugged,728.22,0.4256
+I0924,alba vacuum cordless hepa plus m0924,vacuum,alba,cordless|hepa,277.28,0.5746
+I0925,juno headphones noise cancelling wireless max m0925,headphones,juno,noise cancelling|wireless,149.25,0.3962
+I0926,cobalt laptop refurbished oled screen m0926,laptop,cobalt,refurbished|oled screen,1219.85,0.1798
+I0927,woven camera mirrorless 4k video classic m0927,camera,woven,mirrorless|4k video,622.26,0.3654
+I0928,yarrow coffee maker espresso drip classic m0928,coffee maker,yarrow,espresso|drip,95.64,0.7151
+I0929,pique running shoes waterproof cushioned m0929,running shoes,pique,waterproof|cushioned,158.55,0.8222
+I0930,alba smartwatch heart rate amoled m0930,smartwatch,alba,heart rate|amoled,426.73,0.4979
+I0931,opel backpack minimal hiking m0931,backpack,opel,minimal|hiking,59.43,0.4079
+I0932,helix speaker smart portable pro m0932,speaker,helix,smart|portable,139.06,0.4734
+I0933,nexa monitor ultrawide curved classic m0933,monitor,nexa,ultrawide|curved,275.05,0.5428
+I0934,cinder keyboard compact ergonomic m0934,keyboard,cinder,compact|ergonomic,122.43,0.6572
+I0935,dune tablet kids android m0935,tablet,dune,kids|android,845.86,0.2591
+I0936,taro vacuum handheld hepa m0936,vacuum,taro,handheld|hepa,239.47,0.6632
+I0937,ember headphones over ear studio m0937,headphones,ember,over ear|studio,168.67,0.1529
+I0938,helix laptop 16gb ram ultrabook plus m0938,laptop,helix,16gb ram|ultrabook,1161.27,0.5808
+I0939,sable camera 4k video mirrorless plus m0939,camera,sable,4k video|mirrorless,723.5,0.6523
+I0940,cinder coffee maker espresso single serve max m0940,coffee maker,cinder,espresso|single serve,168.37,0.3123
+I0941,iris running shoes racing waterproof pro m0941,running shoes,iris,racing|waterproof,92.61,0.6045
+I0942,dune smartwatch heart rate fitness m0942,smartwatch,dune,heart rate|fitness,216.12,0.6068
+I0943,gable backpack hiking minimal m0943,backpack,gable,hiking|minimal,150.76,0.1248
+I0944,mako speaker portable bookshelf max m0944,speaker,mako,portable|bookshelf,117.64,0.3899
+I0945,harbor monitor 4k ultrawide lite m0945,monitor,harbor,4k|ultrawide,170.02,0.4164
+I0946,sable keyboard compact mechanical classic m0946,keyboard,sable,compact|mechanical,110.68,0.6396
+I0947,harbor tablet android drawing m0947,tablet,harbor,android|drawing,672.36,0.4833
+I0948,nexa vacuum handheld robot m0948,vacuum,nexa,handheld|robot,175.06,0.1084
+I0949,mica headphones studio over ear plus m0949,headphones,mica,studio|over ear,126.18,0.2184
+I0950,cinder laptop ultrabook refurbished max m0950,laptop,cinder,ultrabook|refurbished,1090.13,0.1571
+I0951,kite camera dslr compact m0951,camera,kite,dslr|compact,809.5,0.699
+I0952,dune coffee maker single serve portable lite m0952,coffee maker,dune,single serve|portable,138.65,0.1014
+I0953,sable running shoes cushioned racing lite m0953,running shoes,sable,cushioned|racing,182.28,0.3618
+I0954,opel smartwatch solar amoled plus m0954,smartwatch,opel,solar|amoled,362.84,0.2842
+I0955,helix backpack minimal waterproof lite m0955,backpack,helix,minimal|waterproof,94.0,0.2423
+I0956,jolt speaker smart party plus m0956,speaker,jolt,smart|party,220.65,0.152
+I0957,gable monitor curved ultrawide classic m0957,monitor,gable,curved|ultrawide,369.18,0.3281
+I0958,gable keyboard ergonomic mechanical m0958,keyboard,gable,ergonomic|mechanical,189.75,0.7758
+I0959,sable tablet kids android plus m0959,tablet,sable,kids|android,763.57,0.3784
+I0960,mica vacuum cordless pet pro m0960,vacuum,mica,cordless|pet,141.95,0.1036
+I0961,umbra headphones earbud noise cancelling m0961,headphones,umbra,earbud|noise cancelling,169.4,0.1122
+I0962,kestrel laptop 16gb ram refurbished lite m0962,laptop,kestrel,16gb ram|refurbished,1755.17,0.4828
+I0963,juno camera dslr mirrorless plus m0963,camera,juno,dslr|mirrorless,1018.47,0.7366
+I0964,cinder coffee maker single serve portable m0964,coffee maker,cinder,single serve|portable,139.7,0.4646
+I0965,kestrel running shoes racing cushioned classic m0965,running shoes,kestrel,racing|cushioned,120.26,0.4404
+I0966,lumen smartwatch heart rate solar m0966,smartwatch,lumen,heart rate|solar,345.34,0.2113
+I0967,rune backpack waterproof minimal m0967,backpack,rune,waterproof|minimal,82.55,0.2701
+I0968,flint speaker portable smart plus m0968,speaker,flint,portable|smart,233.75,0.0987
+I0969,harbor monitor ultrawide curved lite m0969,monitor,harbor,ultrawide|curved,274.67,0.8226
+I0970,xeno keyboard rgb mechanical plus m0970,keyboard,xeno,rgb|mechanical,72.42,0.3163
+I0971,gable tablet stylus drawing classic m0971,tablet,gable,stylus|drawing,677.58,0.3305
+I0972,daxin vacuum cordless pet lite m0972,vacuum,daxin,cordless|pet,369.72,0.315
+I0973,gable headphones over ear noise cancelling m0973,headphones,gable,over ear|noise cancelling,126.99,0.3614
+I0974,cinder laptop refurbished ultrabook pro m0974,laptop,cinder,refurbished|ultrabook,1484.9,0.3961
+I0975,alba camera 4k video waterproof max m0975,camera,alba,4k video|waterproof,1570.34,0.4274
+I0976,mako coffee maker espresso single serve m0976,coffee maker,mako,espresso|single serve,82.35,0.1019
+I0977,kestrel running shoes cushioned trail lite m0977,running shoes,kestrel,cushioned|trail,127.64,0.2849
+I0978,umbra smartwatch heart rate amoled classic m0978,smartwatch,umbra,heart rate|amoled,224.85,0.6394
+I0979,helix backpack hiking waterproof lite m0979,backpack,helix,hiking|waterproof,39.57,0.7408
+I0980,iris speaker smart bluetooth m0980,speaker,iris,smart|bluetooth,109.91,0.5652
+I0981,alba monitor ultrawide gaming lite m0981,monitor,alba,ultrawide|gaming,426.5,0.41
+I0982,cobalt keyboard compact rgb max m0982,keyboard,cobalt,compact|rgb,98.86,0.5516
+I0983,iris tablet kids android m0983,tablet,iris,kids|android,907.42,0.3646
+I0984,harbor vacuum pet hepa m0984,vacuum,harbor,pet|hepa,327.96,0.3942
+I0985,alba headphones earbud wireless m0985,headphones,alba,earbud|wireless,196.85,0.3657
+I0986,lumen laptop refurbished oled screen max m0986,laptop,lumen,refurbished|oled screen,788.31,0.61
+I0987,vanta camera waterproof compact m0987,camera,vanta,waterproof|compact,547.66,0.6019
+I0988,umbra coffee maker single serve portable max m0988,coffee maker,umbra,single serve|portable,130.43,0.2708
+I0989,ember running shoes waterproof lightweight pro m0989,running shoes,ember,waterproof|lightweight,183.53,0.4787
+I0990,quill smartwatch gps heart rate m0990,smartwatch,quill,gps|heart rate,397.09,0.4288
+I0991,mica backpack minimal laptop classic m0991,backpack,mica,minimal|laptop,139.74,0.8903
+I0992,pique speaker bluetooth bookshelf plus m0992,speaker,pique,bluetooth|bookshelf,188.44,0.3521
+I0993,echelon monitor ultrawide curved m0993,monitor,echelon,ultrawide|curved,124.24,0.4136
+I0994,opel keyboard mechanical rgb m0994,keyboard,opel,mechanical|rgb,65.52,0.6189
+I0995,brynn tablet kids android pro m0995,tablet,brynn,kids|android,872.52,0.6346
+I0996,cinder vacuum hepa pet plus m0996,vacuum,cinder,hepa|pet,457.35,0.4401
+I0997,mica headphones earbud studio m0997,headphones,mica,earbud|studio,85.91,0.5676
+I0998,alba laptop 16gb ram refurbished m0998,laptop,alba,16gb ram|refurbished,1449.15,0.5831
+I0999,gable camera compact dslr max m0999,camera,gable,compact|dslr,384.19,0.385
+I1000,taro coffee maker grinder drip max m1000,coffee maker,taro,grinder|drip,136.59,0.2444
+I1001,zephyr running shoes trail cushioned m1001,running shoes,zephyr,trail|cushioned,133.07,0.4194
+I1002,echelon smartwatch heart rate fitness classic m1002,smartwatch,echelon,heart rate|fitness,192.54,0.7548
+I1003,mako backpack minimal waterproof m1003,backpack,mako,minimal|waterproof,122.86,0.1669
+I1004,zephyr speaker portable party lite m1004,speaker,zephyr,portable|party,112.33,0.3296
+I1005,gable monitor 4k gaming classic m1005,monitor,gable,4k|gaming,387.82,0.1934
+I1006,quill keyboard ergonomic mechanical m1006,keyboard,quill,ergonomic|mechanical,206.32,0.7291
+I1007,aurex tablet drawing kids m1007,tablet,aurex,drawing|kids,887.36,0.7104
+I1008,vanta vacuum robot hepa m1008,vacuum,vanta,robot|hepa,196.5,0.295
+I1009,gable headphones wireless over ear max m1009,headphones,gable,wireless|over ear,115.99,0.2259
+I1010,sable laptop gaming refurbished m1010,laptop,sable,gaming|refurbished,420.39,0.0527
+I1011,kite camera 4k video mirrorless m1011,camera,kite,4k video|mirrorless,1178.49,0.4195
+I1012,nexa coffee maker espresso portable m1012,coffee maker,nexa,espresso|portable,80.14,0.2447
+I1013,brisk running shoes lightweight trail classic m1013,running shoes,brisk,lightweight|trail,115.84,0.2411
+I1014,cobalt smartwatch heart rate amoled m1014,smartwatch,cobalt,heart rate|amoled,305.37,0.3201
+I1015,loft backpack travel minimal plus m1015,backpack,loft,travel|minimal,89.54,0.2753
+I1016,harbor speaker bluetooth party max m1016,speaker,harbor,bluetooth|party,152.58,0.3838
+I1017,flint monitor ultrawide gaming pro m1017,monitor,flint,ultrawide|gaming,334.73,0.588
+I1018,taro keyboard ergonomic wireless m1018,keyboard,taro,ergonomic|wireless,202.47,0.4082
+I1019,dune tablet drawing kids lite m1019,tablet,dune,drawing|kids,554.7,0.2089
+I1020,mica vacuum pet handheld m1020,vacuum,mica,pet|handheld,271.65,0.4565
+I1021,quill headphones over ear noise cancelling lite m1021,headphones,quill,over ear|noise cancelling,246.51,0.7802
+I1022,rune laptop ultrabook 16gb ram classic m1022,laptop,rune,ultrabook|16gb ram,1029.69,0.109
+I1023,umbra camera 4k video waterproof m1023,camera,umbra,4k video|waterproof,627.77,0.7988
+I1024,gable coffee maker grinder espresso classic m1024,coffee maker,gable,grinder|espresso,113.76,0.2089
+I1025,xeno running shoes trail racing m1025,running shoes,xeno,trail|racing,88.04,0.3751
+I1026,echelon smartwatch solar gps pro m1026,smartwatch,echelon,solar|gps,324.64,0.4636
+I1027,loft backpack waterproof minimal classic m1027,backpack,loft,waterproof|minimal,88.11,0.4349
+I1028,pique speaker smart bluetooth m1028,speaker,pique,smart|bluetooth,120.82,0.9396
+I1029,indigo monitor curved portable m1029,monitor,indigo,curved|portable,308.65,0.4837
+I1030,nexa keyboard mechanical ergonomic lite m1030,keyboard,nexa,mechanical|ergonomic,123.29,0.443
+I1031,daxin tablet kids android m1031,tablet,daxin,kids|android,470.59,0.7484
+I1032,aurex vacuum pet handheld plus m1032,vacuum,aurex,pet|handheld,427.73,0.3175
+I1033,flint headphones earbud over ear classic m1033,headphones,flint,earbud|over ear,100.05,0.3644
+I1034,alba laptop oled screen refurbished m1034,laptop,alba,oled screen|refurbished,709.44,0.2838
+I1035,opel camera waterproof compact m1035,camera,opel,waterproof|compact,801.01,0.7996
+I1036,flint coffee maker single serve portable m1036,coffee maker,flint,single serve|portable,181.05,0.5826
+I1037,dune running shoes trail lightweight pro m1037,running shoes,dune,trail|lightweight,99.09,0.7399
+I1038,kestrel smartwatch solar amoled pro m1038,smartwatch,kestrel,solar|amoled,333.55,0.2794
+I1039,echelon backpack minimal waterproof m1039,backpack,echelon,minimal|waterproof,58.12,0.0952
+I1040,pique speaker bookshelf portable m1040,speaker,pique,bookshelf|portable,199.98,0.3608
+I1041,fenn monitor curved portable m1041,monitor,fenn,curved|portable,237.72,0.1893
+I1042,lumen keyboard rgb compact classic m1042,keyboard,lumen,rgb|compact,165.59,0.4929
+I1043,alba tablet drawing rugged m1043,tablet,alba,drawing|rugged,360.28,0.2238
+I1044,harbor vacuum hepa robot lite m1044,vacuum,harbor,hepa|robot,247.07,0.4542
+I1045,daxin headphones noise cancelling wireless m1045,headphones,daxin,noise cancelling|wireless,186.9,0.6002
+I1046,kestrel laptop 16gb ram gaming plus m1046,laptop,kestrel,16gb ram|gaming,806.11,0.2929
+I1047,aurex camera mirrorless 4k video m1047,camera,aurex,mirrorless|4k video,940.63,0.1619
+I1048,brynn coffee maker grinder drip m1048,coffee maker,brynn,grinder|drip,129.8,0.5163
+I1049,umbra running shoes waterproof cushioned max m1049,running shoes,umbra,waterproof|cushioned,113.79,0.8171
+I1050,gable smartwatch fitness solar plus m1050,smartwatch,gable,fitness|solar,295.68,0.7451
+I1051,rune backpack travel laptop m1051,backpack,rune,travel|laptop,44.0,0.2289
+I1052,opel speaker party bookshelf plus m1052,speaker,opel,party|bookshelf,277.3,0.1042
+I1053,lumen monitor gaming ultrawide m1053,monitor,lumen,gaming|ultrawide,318.24,0.2901
+I1054,yarrow keyboard ergonomic rgb m1054,keyboard,yarrow,ergonomic|rgb,110.11,0.3437
+I1055,quill tablet stylus rugged plus m1055,tablet,quill,stylus|rugged,415.23,0.4983
+I1056,fenn vacuum pet robot max m1056,vacuum,fenn,pet|robot,419.06,0.7603
+I1057,kite headphones wireless studio pro m1057,headphones,kite,wireless|studio,134.51,0.4727
+I1058,zephyr laptop refurbished 16gb ram classic m1058,laptop,zephyr,refurbished|16gb ram,1630.1,0.2581
+I1059,aurex camera 4k video mirrorless pro m1059,camera,aurex,4k video|mirrorless,631.08,0.7428
+I1060,yarrow coffee maker single serve grinder plus m1060,coffee maker,yarrow,single serve|grinder,147.28,0.3563
+I1061,sable running shoes racing cushioned lite m1061,running shoes,sable,racing|cushioned,106.44,0.1147
+I1062,pique smartwatch gps heart rate lite m1062,smartwatch,pique,gps|heart rate,225.79,0.6152
+I1063,opel backpack minimal hiking pro m1063,backpack,opel,minimal|hiking,47.05,0.6838
+I1064,zephyr speaker smart party m1064,speaker,zephyr,smart|party,195.66,0.4562
+I1065,fenn monitor gaming curved m1065,monitor,fenn,gaming|curved,212.71,0.9303
+I1066,harbor keyboard rgb compact pro m1066,keyboard,harbor,rgb|compact,150.41,0.2779
+I1067,echelon tablet rugged drawing m1067,tablet,echelon,rugged|drawing,545.86,0.3292
+I1068,taro vacuum pet handheld classic m1068,vacuum,taro,pet|handheld,338.93,0.5274
+I1069,woven headphones earbud noise cancelling max m1069,headphones,woven,earbud|noise cancelling,201.63,0.3096
+I1070,rune laptop ultrabook 16gb ram max m1070,laptop,rune,ultrabook|16gb ram,1434.03,0.2725
+I1071,mako camera waterproof dslr lite m1071,camera,mako,waterproof|dslr,1237.61,0.1155
+I1072,echelon coffee maker espresso portable plus m1072,coffee maker,echelon,espresso|portable,114.31,0.188
+I1073,ember running shoes trail racing m1073,running shoes,ember,trail|racing,203.62,0.4283
+I1074,umbra smartwatch heart rate gps m1074,smartwatch,umbra,heart rate|gps,449.54,0.3533
+I1075,quill backpack waterproof hiking max m1075,backpack,quill,waterproof|hiking,117.88,0.7541
+I1076,aurex speaker portable party classic m1076,speaker,aurex,portable|party,247.77,0.3934
+I1077,aurex monitor portable curved m1077,monitor,aurex,portable|curved,297.18,0.1602
+I1078,zephyr keyboard rgb compact plus m1078,keyboard,zephyr,rgb|compact,76.08,0.2934
+I1079,echelon tablet android stylus max m1079,tablet,echelon,android|stylus,660.01,0.7987
+I1080,alba vacuum cordless hepa m1080,vacuum,alba,cordless|hepa,211.27,0.6533
+I1081,zephyr headphones studio wireless m1081,headphones,zephyr,studio|wireless,153.59,0.165
+I1082,harbor laptop ultrabook 16gb ram pro m1082,laptop,harbor,ultrabook|16gb ram,1254.2,0.1935
+I1083,echelon camera 4k video compact m1083,camera,echelon,4k video|compact,1069.47,0.1598
+I1084,jolt coffee maker single serve grinder classic m1084,coffee maker,jolt,single serve|grinder,160.2,0.5176
+I1085,yarrow running shoes trail racing pro m1085,running shoes,yarrow,trail|racing,80.72,0.1524
+I1086,juno smartwatch heart rate gps max m1086,smartwatch,juno,heart rate|gps,383.65,0.5748
+I1087,dune backpack travel laptop m1087,backpack,dune,travel|laptop,89.84,0.4174
+I1088,gable speaker bluetooth portable max m1088,speaker,gable,bluetooth|portable,291.91,0.8641
+I1089,aurex monitor ultrawide portable m1089,monitor,aurex,ultrawide|portable,361.92,0.436
+I1090,alba keyboard wireless ergonomic m1090,keyboard,alba,wireless|ergonomic,126.96,0.6872
+I1091,mica tablet stylus rugged m1091,tablet,mica,stylus|rugged,928.81,0.5473
+I1092,vanta vacuum pet cordless plus m1092,vacuum,vanta,pet|cordless,257.8,0.4512
+I1093,iris headphones noise cancelling wireless max m1093,headphones,iris,noise cancelling|wireless,89.63,0.7923
+I1094,rune laptop gaming 16gb ram pro m1094,laptop,rune,gaming|16gb ram,1156.53,0.0758
+I1095,indigo camera dslr waterproof lite m1095,camera,indigo,dslr|waterproof,929.95,0.3531
+I1096,loft coffee maker grinder drip pro m1096,coffee maker,loft,grinder|drip,224.72,0.5099
+I1097,zephyr running shoes waterproof lightweight m1097,running shoes,zephyr,waterproof|lightweight,191.9,0.5644
+I1098,cinder smartwatch solar heart rate m1098,smartwatch,cinder,solar|heart rate,253.2,0.715
+I1099,cobalt backpack laptop minimal lite m1099,backpack,cobalt,laptop|minimal,51.56,0.7028
+I1100,nexa speaker party smart m1100,speaker,nexa,party|smart,387.83,0.4455
+I1101,indigo monitor gaming 4k m1101,monitor,indigo,gaming|4k,330.99,0.8297
+I1102,rune keyboard compact rgb max m1102,keyboard,rune,compact|rgb,149.85,0.4154
+I1103,harbor tablet android kids lite m1103,tablet,harbor,android|kids,683.61,0.5051
+I1104,umbra vacuum robot pet plus m1104,vacuum,umbra,robot|pet,356.01,0.7893
+I1105,yarrow headphones studio noise cancelling m1105,headphones,yarrow,studio|noise cancelling,161.15,0.6028
+I1106,vanta laptop ultrabook 16gb ram m1106,laptop,vanta,ultrabook|16gb ram,974.0,0.2707
+I1107,kestrel camera compact waterproof lite m1107,camera,kestrel,compact|waterproof,1386.94,0.1749
+I1108,sable coffee maker espresso single serve plus m1108,coffee maker,sable,espresso|single serve,134.18,0.3494
+I1109,daxin running shoes lightweight cushioned m1109,running shoes,daxin,lightweight|cushioned,251.19,0.4323
+I1110,cobalt smartwatch fitness heart rate m1110,smartwatch,cobalt,fitness|heart rate,477.69,0.1616
+I1111,pique backpack waterproof travel m1111,backpack,pique,waterproof|travel,84.27,0.4735
+I1112,nexa speaker portable bluetooth pro m1112,speaker,nexa,portable|bluetooth,134.12,0.2732
+I1113,quill monitor gaming ultrawide m1113,monitor,quill,gaming|ultrawide,238.17,0.408
+I1114,lumen keyboard wireless mechanical m1114,keyboard,lumen,wireless|mechanical,180.31,0.4465
+I1115,umbra tablet android stylus pro m1115,tablet,umbra,android|stylus,1154.85,0.5105
+I1116,opel vacuum cordless pet pro m1116,vacuum,opel,cordless|pet,270.5,0.6913
+I1117,loft headphones earbud noise cancelling m1117,headphones,loft,earbud|noise cancelling,152.25,0.4327
+I1118,opel laptop 16gb ram gaming m1118,laptop,opel,16gb ram|gaming,978.01,0.4085
+I1119,loft camera 4k video compact m1119,camera,loft,4k video|compact,641.0,0.6754
+I1120,umbra coffee maker drip portable m1120,coffee maker,umbra,drip|portable,240.71,0.6849
+I1121,juno running shoes cushioned racing lite m1121,running shoes,juno,cushioned|racing,94.34,0.3986
+I1122,grove smartwatch solar fitness max m1122,smartwatch,grove,solar|fitness,197.23,0.0736
+I1123,helix backpack hiking waterproof classic m1123,backpack,helix,hiking|waterproof,97.87,0.4237
+I1124,harbor speaker bluetooth party lite m1124,speaker,harbor,bluetooth|party,163.96,0.3159
+I1125,mako monitor gaming curved classic m1125,monitor,mako,gaming|curved,297.56,0.4089
+I1126,mako keyboard ergonomic rgb plus m1126,keyboard,mako,ergonomic|rgb,126.93,0.3725
+I1127,mako tablet stylus rugged plus m1127,tablet,mako,stylus|rugged,389.63,0.8723
+I1128,flint vacuum pet robot m1128,vacuum,flint,pet|robot,373.61,0.2951
+I1129,pique headphones earbud over ear plus m1129,headphones,pique,earbud|over ear,166.78,0.2632
+I1130,yarrow laptop 16gb ram gaming m1130,laptop,yarrow,16gb ram|gaming,682.36,0.4291
+I1131,brisk camera dslr compact m1131,camera,brisk,dslr|compact,322.36,0.3722
+I1132,kestrel coffee maker drip espresso pro m1132,coffee maker,kestrel,drip|espresso,252.89,0.7627
+I1133,indigo running shoes cushioned lightweight m1133,running shoes,indigo,cushioned|lightweight,145.54,0.3689
+I1134,kestrel smartwatch gps heart rate classic m1134,smartwatch,kestrel,gps|heart rate,485.3,0.8418
+I1135,yarrow backpack laptop hiking classic m1135,backpack,yarrow,laptop|hiking,192.26,0.3733
+I1136,xeno speaker smart bluetooth classic m1136,speaker,xeno,smart|bluetooth,167.77,0.1336
+I1137,dune monitor 4k curved plus m1137,monitor,dune,4k|curved,411.62,0.7941
+I1138,echelon keyboard wireless compact lite m1138,keyboard,echelon,wireless|compact,140.33,0.4276
+I1139,mica tablet stylus android lite m1139,tablet,mica,stylus|android,667.91,0.4641
+I1140,nexa vacuum pet cordless m1140,vacuum,nexa,pet|cordless,375.06,0.4531
+I1141,nexa headphones wireless noise cancelling max m1141,headphones,nexa,wireless|noise cancelling,212.24,0.566
+I1142,aurex laptop oled screen refurbished pro m1142,laptop,aurex,oled screen|refurbished,1486.44,0.1989
+I1143,echelon camera waterproof dslr max m1143,camera,echelon,waterproof|dslr,1042.84,0.4319
+I1144,umbra coffee maker single serve grinder plus m1144,coffee maker,umbra,single serve|grinder,171.04,0.2416
+I1145,dune running shoes waterproof cushioned m1145,running shoes,dune,waterproof|cushioned,97.34,0.2951
+I1146,rune smartwatch amoled gps classic m1146,smartwatch,rune,amoled|gps,290.29,0.8733
+I1147,umbra backpack travel hiking max m1147,backpack,umbra,travel|hiking,92.84,0.482
+I1148,cobalt speaker bluetooth portable classic m1148,speaker,cobalt,bluetooth|portable,274.64,0.7036
+I1149,juno monitor portable 4k m1149,monitor,juno,portable|4k,371.2,0.6814
+I1150,sable keyboard ergonomic rgb m1150,keyboard,sable,ergonomic|rgb,118.28,0.9527
+I1151,sable tablet android rugged lite m1151,tablet,sable,android|rugged,329.76,0.4049
+I1152,xeno vacuum pet robot classic m1152,vacuum,xeno,pet|robot,308.64,0.0428
+I1153,vanta headphones over ear wireless plus m1153,headphones,vanta,over ear|wireless,71.51,0.7938
+I1154,daxin laptop ultrabook refurbished m1154,laptop,daxin,ultrabook|refurbished,1551.43,0.2623
+I1155,sable camera compact mirrorless m1155,camera,sable,compact|mirrorless,977.8,0.4459
+I1156,opel coffee maker portable espresso m1156,coffee maker,opel,portable|espresso,106.35,0.4861
+I1157,grove running shoes trail waterproof m1157,running shoes,grove,trail|waterproof,122.64,0.0479
+I1158,brisk smartwatch heart rate fitness lite m1158,smartwatch,brisk,heart rate|fitness,446.92,0.2059
+I1159,mica backpack hiking waterproof m1159,backpack,mica,hiking|waterproof,54.12,0.4695
+I1160,kite speaker bluetooth bookshelf m1160,speaker,kite,bluetooth|bookshelf,117.94,0.4764
+I1161,brisk monitor gaming curved m1161,monitor,brisk,gaming|curved,291.77,0.6053
+I1162,yarrow keyboard wireless mechanical lite m1162,keyboard,yarrow,wireless|mechanical,77.36,0.3709
+I1163,mica tablet rugged stylus plus m1163,tablet,mica,rugged|stylus,378.5,0.7091
+I1164,north vacuum handheld cordless lite m1164,vacuum,north,handheld|cordless,304.13,0.2999
+I1165,yarrow headphones earbud noise cancelling lite m1165,headphones,yarrow,earbud|noise cancelling,98.6,0.4321
+I1166,helix laptop refurbished ultrabook max m1166,laptop,helix,refurbished|ultrabook,1220.62,0.4948
+I1167,fenn camera 4k video mirrorless m1167,camera,fenn,4k video|mirrorless,626.46,0.5804
+I1168,kestrel coffee maker portable drip classic m1168,coffee maker,kestrel,portable|drip,174.12,0.3144
+I1169,brisk running shoes trail cushioned pro m1169,running shoes,brisk,trail|cushioned,118.2,0.5756
+I1170,cobalt smartwatch heart rate fitness m1170,smartwatch,cobalt,heart rate|fitness,267.97,0.6807
+I1171,jolt backpack minimal travel lite m1171,backpack,jolt,minimal|travel,100.15,0.4458
+I1172,jolt speaker party smart m1172,speaker,jolt,party|smart,144.71,0.3966
+I1173,dune monitor portable gaming plus m1173,monitor,dune,portable|gaming,377.53,0.2898
+I1174,dune keyboard compact wireless plus m1174,keyboard,dune,compact|wireless,71.12,0.8391
+I1175,taro tablet stylus kids m1175,tablet,taro,stylus|kids,1217.22,0.6842
+I1176,mica vacuum handheld robot m1176,vacuum,mica,handheld|robot,518.34,0.1702
+I1177,mica headphones over ear studio classic m1177,headphones,mica,over ear|studio,117.12,0.3067
+I1178,zephyr laptop ultrabook refurbished m1178,laptop,zephyr,ultrabook|refurbished,1347.08,0.2097
+I1179,yarrow camera waterproof dslr plus m1179,camera,yarrow,waterproof|dslr,1001.09,0.3931
+I1180,zephyr coffee maker drip grinder m1180,coffee maker,zephyr,drip|grinder,71.89,0.457
+I1181,flint running shoes waterproof cushioned m1181,running shoes,flint,waterproof|cushioned,101.46,0.7313
+I1182,loft smartwatch gps fitness m1182,smartwatch,loft,gps|fitness,186.93,0.1644
+I1183,iris backpack hiking travel plus m1183,backpack,iris,hiking|travel,121.63,0.4659
+I1184,ember speaker portable bluetooth lite m1184,speaker,ember,portable|bluetooth,362.03,0.3955
+I1185,iris monitor ultrawide portable lite m1185,monitor,iris,ultrawide|portable,459.11,0.1717
+I1186,woven keyboard wireless ergonomic pro m1186,keyboard,woven,wireless|ergonomic,69.08,0.2431
+I1187,dune tablet kids drawing plus m1187,tablet,dune,kids|drawing,727.91,0.4045
+I1188,nexa vacuum cordless robot m1188,vacuum,nexa,cordless|robot,246.57,0.9331
+I1189,aurex headphones studio over ear plus m1189,headphones,aurex,studio|over ear,183.4,0.7434
+I1190,quill laptop ultrabook 16gb ram m1190,laptop,quill,ultrabook|16gb ram,922.22,0.1748
+I1191,harbor camera waterproof mirrorless classic m1191,camera,harbor,waterproof|mirrorless,700.9,0.1625
+I1192,nexa coffee maker drip portable pro m1192,coffee maker,nexa,drip|portable,76.34,0.4772
+I1193,helix running shoes waterproof cushioned max m1193,running shoes,helix,waterproof|cushioned,156.82,0.2448
+I1194,aurex smartwatch heart rate fitness max m1194,smartwatch,aurex,heart rate|fitness,169.08,0.489
+I1195,dune backpack waterproof minimal m1195,backpack,dune,waterproof|minimal,171.67,0.4514
+I1196,loft speaker party bookshelf plus m1196,speaker,loft,party|bookshelf,148.83,0.7307
+I1197,loft monitor portable ultrawide classic m1197,monitor,loft,portable|ultrawide,262.42,0.7692
+I1198,cobalt keyboard compact wireless m1198,keyboard,cobalt,compact|wireless,190.79,0.6088
+I1199,helix tablet android drawing m1199,tablet,helix,android|drawing,709.66,0.5021
+I1200,fenn vacuum cordless hepa max m1200,vacuum,fenn,cordless|hepa,324.03,0.4336

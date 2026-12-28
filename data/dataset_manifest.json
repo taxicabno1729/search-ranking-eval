@@ -1,0 +1,102 @@
+{
+  "seed": 28,
+  "synthetic": true,
+  "catalog_size": 1200,
+  "categories": [
+    "headphones",
+    "laptop",
+    "camera",
+    "coffee maker",
+    "running shoes",
+    "smartwatch",
+    "backpack",
+    "speaker",
+    "monitor",
+    "keyboard",
+    "tablet",
+    "vacuum"
+  ],
+  "brands": [
+    "aurex",
+    "brynn",
+    "cobalt",
+    "daxin",
+    "ember",
+    "fenn",
+    "grove",
+    "helix",
+    "iris",
+    "juno",
+    "kestrel",
+    "lumen",
+    "mako",
+    "north",
+    "opel",
+    "pique",
+    "quill",
+    "rune",
+    "sable",
+    "taro",
+    "umbra",
+    "vanta",
+    "woven",
+    "xeno",
+    "yarrow",
+    "zephyr",
+    "alba",
+    "brisk",
+    "cinder",
+    "dune",
+    "echelon",
+    "flint",
+    "gable",
+    "harbor",
+    "indigo",
+    "jolt",
+    "kite",
+    "loft",
+    "mica",
+    "nexa"
+  ],
+  "queries": {
+    "total": 350,
+    "types": {
+      "brand_attr": 175,
+      "brand": 88,
+      "attr": 87
+    },
+    "split": {
+      "train": 210,
+      "val": 70,
+      "test": 70
+    },
+    "split_sizes": {
+      "train": 210,
+      "val": 70,
+      "test": 70
+    },
+    "unique_query_texts": 350,
+    "budget_rule": "seed item price x Uniform(0.88, 1.25)",
+    "lexical_noise": {
+      "none": 239,
+      "brand_typo": 59,
+      "attr_variant": 52
+    },
+    "lexical_noise_rate": 0.3
+  },
+  "qrels": {
+    "positive_pairs": 24278,
+    "grade_distribution": {
+      "1": 16896,
+      "2": 7103,
+      "3": 279
+    },
+    "relevant_grade_ge_2": 7382,
+    "per_query_grade_ge_2_min": 1,
+    "per_query_grade_ge_2_mean": 21.09,
+    "per_query_grade_ge_2_max": 56,
+    "queries_with_grade_3": 175
+  },
+  "relevance_rule": "category +1; brand match +1 (if query names brand); attr match +1 (if query names attr); price > 1.15x budget -1, > 1.4x budget -2; clipped 0..3",
+  "query_generation": "seed item -> category; brand/attr sampled from seed item according to query type; budget from seed price; 30% of queries use a brand typo or attribute variant that does not token-match catalogue titles (relevance still uses true intent)"
+}

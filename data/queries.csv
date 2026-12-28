@@ -1,0 +1,351 @@
+query_id,query,type,split,budget,intent_category,intent_brand,intent_attr,seed_item,lexical_noise
+Q001,lof keyboard ergonomic,brand_attr,train,88.11,keyboard,loft,ergonomic,I0382,brand_typo
+Q002,pique backpack,brand,val,94.55,backpack,pique,,I1111,none
+Q003,indigo monitor portable,brand_attr,val,539.38,monitor,indigo,portable,I0093,none
+Q004,aurex keyboard mechanical,brand_attr,val,94.82,keyboard,aurex,mechanical,I0250,none
+Q005,laptop oled display classic,attr,train,1630.85,laptop,,oled screen,I0698,attr_variant
+Q006,grov smartwatch,brand,val,332.9,smartwatch,grove,,I0042,brand_typo
+Q007,smartwatch amoled classic,attr,train,261.11,smartwatch,,amoled,I0678,none
+Q008,jolt monitor gaming,brand_attr,test,282.51,monitor,jolt,gaming,I0621,none
+Q009,quill smartwatch,brand,val,162.37,smartwatch,quill,,I0558,none
+Q010,cinder coffee maker portability,brand_attr,test,152.84,coffee maker,cinder,portable,I0964,attr_variant
+Q011,mako backpack travel,brand_attr,val,89.79,backpack,mako,travel,I0667,none
+Q012,sable monitor portable,brand_attr,test,559.04,monitor,sable,portable,I0669,none
+Q013,indig smartwatch heart rate,brand_attr,train,246.92,smartwatch,indigo,heart rate,I0654,brand_typo
+Q014,flint coffee maker portable,brand_attr,train,215.4,coffee maker,flint,portable,I1036,none
+Q015,yarrow coffee maker dripping,brand_attr,test,151.83,coffee maker,yarrow,drip,I0472,attr_variant
+Q016,aurex monitor,brand,test,443.38,monitor,aurex,,I0573,none
+Q017,daxin backpack hike,brand_attr,val,221.39,backpack,daxin,hiking,I0355,attr_variant
+Q018,vanta headphones over ear,brand_attr,val,80.6,headphones,vanta,over ear,I1153,none
+Q019,lumen speaker party,brand_attr,train,174.07,speaker,lumen,party,I0908,none
+Q020,keyboard mechanic plus,attr,val,94.33,keyboard,,mechanical,I1162,attr_variant
+Q021,juno laptop,brand,train,948.3,laptop,juno,,I0674,none
+Q022,flint keyboard ergonomic,brand_attr,train,48.04,keyboard,flint,ergonomic,I0706,none
+Q023,vacuum pet classic,attr,train,359.28,vacuum,,pet,I0144,none
+Q024,dune monitor gaming,brand_attr,test,288.77,monitor,dune,gaming,I0069,none
+Q025,jolt smartwatch fitness,brand_attr,train,387.54,smartwatch,jolt,fitness,I0222,none
+Q026,echelon tablet drawing,brand_attr,train,650.07,tablet,echelon,drawing,I1067,none
+Q027,vacuum hepa lite,attr,val,248.96,vacuum,,hepa,I0708,none
+Q028,running shoes water resistant pro,attr,train,296.26,running shoes,,waterproof,I0545,attr_variant
+Q029,mako keyboard,brand,train,152.9,keyboard,mako,,I1126,none
+Q030,headphones ear buds max,attr,train,120.42,headphones,,earbud,I0661,attr_variant
+Q031,fenn backpack traveller,brand_attr,test,144.47,backpack,fenn,travel,I0319,attr_variant
+Q032,ember backpack waterproof,brand_attr,train,81.67,backpack,ember,waterproof,I0199,none
+Q033,headphones wireless plus,attr,val,130.88,headphones,,wireless,I1009,none
+Q034,pique headphones,brand,train,215.92,headphones,pique,,I0649,none
+Q035,umbra speaker portable,brand_attr,train,128.12,speaker,umbra,portable,I0188,none
+Q036,quil monitor,brand,test,265.29,monitor,quill,,I0261,brand_typo
+Q037,laptop oled display pro,attr,val,946.23,laptop,,oled screen,I0806,attr_variant
+Q038,opel camera waterproof,brand_attr,train,712.86,camera,opel,waterproof,I1035,none
+Q039,dun smartwatch heart rate,brand_attr,train,217.43,smartwatch,dune,heart rate,I0630,brand_typo
+Q040,lumen keyboard mechanical,brand_attr,train,200.78,keyboard,lumen,mechanical,I1114,none
+Q041,north keyboard rainbow,brand_attr,test,187.63,keyboard,north,rgb,I0682,attr_variant
+Q042,yarro tablet android,brand_attr,train,630.71,tablet,yarrow,android,I0443,brand_typo
+Q043,echelon camera,brand,train,1025.07,camera,echelon,,I0231,none
+Q044,camera uhd video pro,attr,train,593.47,camera,,4k video,I0927,attr_variant
+Q045,flint headphones earbud,brand_attr,train,398.11,headphones,flint,earbud,I0241,none
+Q046,north smartwatch amoled,brand_attr,train,175.06,smartwatch,north,amoled,I0330,none
+Q047,gable tablet drawing,brand_attr,test,566.86,tablet,gable,drawing,I0839,none
+Q048,jol keyboard,brand,train,154.1,keyboard,jolt,,I0226,brand_typo
+Q049,yarrow headphones,brand,test,231.38,headphones,yarrow,,I0541,none
+Q050,sabl camera 4k video,brand_attr,train,810.6,camera,sable,4k video,I0939,brand_typo
+Q051,north backpack waterproof,brand_attr,val,189.74,backpack,north,waterproof,I0235,none
+Q052,alba laptop,brand,val,1038.36,laptop,alba,,I0218,none
+Q053,nexa vacuum robot,brand_attr,val,227.17,vacuum,nexa,robot,I0024,none
+Q054,brynn laptop,brand,test,1288.14,laptop,brynn,,I0446,none
+Q055,kestrel speaker smart,brand_attr,test,366.27,speaker,kestrel,smart,I0620,none
+Q056,cobal laptop,brand,train,1097.72,laptop,cobalt,,I0530,brand_typo
+Q057,lumen keyboard rgb,brand_attr,train,176.04,keyboard,lumen,rgb,I1042,none
+Q058,bris backpack,brand,train,87.45,backpack,brisk,,I0259,brand_typo
+Q059,backpack minimal plus,attr,test,148.53,backpack,,minimal,I1003,none
+Q060,vacuum hepa pro,attr,train,255.75,vacuum,,hepa,I0864,none
+Q061,dune monitor portable,brand_attr,test,393.53,monitor,dune,portable,I1173,none
+Q062,coffee maker espresso pro,attr,train,127.72,coffee maker,,espresso,I0088,none
+Q063,cinde tablet kids,brand_attr,train,682.41,tablet,cinder,kids,I0659,brand_typo
+Q064,brisk keyboard wireless,brand_attr,test,76.46,keyboard,brisk,wireless,I0430,none
+Q065,nexa vacuum hepa,brand_attr,val,474.67,vacuum,nexa,hepa,I0216,none
+Q066,keyboard rgb max,attr,val,110.37,keyboard,,rgb,I0106,none
+Q067,running shoes cushioned classic,attr,train,153.33,running shoes,,cushioned,I0881,none
+Q068,harbo tablet kids,brand_attr,train,651.07,tablet,harbor,kids,I1103,brand_typo
+Q069,indigo coffee maker drip,brand_attr,train,75.96,coffee maker,indigo,drip,I0460,none
+Q070,kestrel laptop oled screen,brand_attr,train,976.14,laptop,kestrel,oled screen,I0494,none
+Q071,nexa speaker bookshelf,brand_attr,train,348.96,speaker,nexa,bookshelf,I0704,none
+Q072,pique monitor ultrawide,brand_attr,train,346.16,monitor,pique,ultrawide,I0693,none
+Q073,cinder vacuum,brand,test,300.87,vacuum,cinder,,I0696,none
+Q074,sable running shoes racing,brand_attr,val,101.73,running shoes,sable,racing,I0149,none
+Q075,rune monitor gaming,brand_attr,val,557.04,monitor,rune,gaming,I0585,none
+Q076,kestrel running shoes trail,brand_attr,train,158.53,running shoes,kestrel,trail,I0977,none
+Q077,headphones noise cancelling lite,attr,test,251.95,headphones,,noise cancelling,I0385,none
+Q078,indigo keyboard compact,brand_attr,train,69.91,keyboard,indigo,compact,I0874,none
+Q079,rune tablet kids,brand_attr,test,547.79,tablet,rune,kids,I0119,none
+Q080,kestrel camera compact,brand_attr,train,1261.35,camera,kestrel,compact,I1107,none
+Q081,piqu smartwatch gps,brand_attr,train,265.86,smartwatch,pique,gps,I1062,brand_typo
+Q082,mic backpack,brand,test,134.19,backpack,mica,,I0751,brand_typo
+Q083,indigo coffee maker grinder,brand_attr,train,65.93,coffee maker,indigo,grinder,I0460,none
+Q084,daxi running shoes cushioned,brand_attr,train,226.91,running shoes,daxin,cushioned,I1109,brand_typo
+Q085,vant tablet,brand,train,570.36,tablet,vanta,,I0371,brand_typo
+Q086,flint speaker,brand,train,138.38,speaker,flint,,I0776,none
+Q087,xeno coffee maker drip,brand_attr,val,64.54,coffee maker,xeno,drip,I0856,none
+Q088,monitor gaming lite,attr,train,226.7,monitor,,gaming,I0873,none
+Q089,tablet robot os classic,attr,val,564.47,tablet,,android,I0263,attr_variant
+Q090,flint monitor gaming,brand_attr,train,287.5,monitor,flint,gaming,I0273,none
+Q091,daxin headphones over ear,brand_attr,val,178.35,headphones,daxin,over ear,I0181,none
+Q092,nort smartwatch,brand,train,233.21,smartwatch,north,,I0822,brand_typo
+Q093,nex camera dslr,brand_attr,train,563.49,camera,nexa,dslr,I0915,brand_typo
+Q094,dune tablet,brand,train,778.11,tablet,dune,,I0851,none
+Q095,heli coffee maker,brand,val,195.94,coffee maker,helix,,I0388,brand_typo
+Q096,dune vacuum pet,brand_attr,test,337.51,vacuum,dune,pet,I0384,none
+Q097,nexa keyboard ergo,brand_attr,train,125.58,keyboard,nexa,ergonomic,I1030,attr_variant
+Q098,aurex speaker party,brand_attr,train,251.19,speaker,aurex,party,I1076,none
+Q099,grove laptop gaming,brand_attr,test,1325.02,laptop,grove,gaming,I0554,none
+Q100,monitor portable classic,attr,train,237.34,monitor,,portable,I0165,none
+Q101,wove monitor,brand,val,755.56,monitor,woven,,I0765,brand_typo
+Q102,jolt laptop 16gb ram,brand_attr,val,1102.63,laptop,jolt,16gb ram,I0806,none
+Q103,cinder smartwatch solar,brand_attr,train,260.77,smartwatch,cinder,solar,I1098,none
+Q104,running shoes trail classic,attr,train,60.49,running shoes,,trail,I0089,none
+Q105,taro keyboard wireless,brand_attr,train,102.35,keyboard,taro,wireless,I0202,none
+Q106,kestrel coffee maker portable,brand_attr,train,200.23,coffee maker,kestrel,portable,I1168,none
+Q107,quill laptop 16gb ram,brand_attr,train,1722.22,laptop,quill,16gb ram,I0422,none
+Q108,sable speaker,brand,test,238.95,speaker,sable,,I0140,none
+Q109,yarro running shoes,brand,train,80.4,running shoes,yarrow,,I0329,brand_typo
+Q110,backpack waterproof lite,attr,train,84.67,backpack,,waterproof,I0955,none
+Q111,cinder smartwatch amoled,brand_attr,train,144.0,smartwatch,cinder,amoled,I0774,none
+Q112,iris backpack,brand,train,138.7,backpack,iris,,I1183,none
+Q113,running shoes racing lite,attr,train,191.32,running shoes,,racing,I0101,none
+Q114,alba tablet,brand,train,695.62,tablet,alba,,I0203,none
+Q115,yarrow keyboard wireless,brand_attr,train,63.56,keyboard,yarrow,wireless,I0898,none
+Q116,headphones over ear max,attr,train,198.26,headphones,,over ear,I0289,none
+Q117,headphones studio pro,attr,val,192.23,headphones,,studio,I0349,none
+Q118,helix headphones studio,brand_attr,train,122.89,headphones,helix,studio,I0169,none
+Q119,embe keyboard,brand,test,136.28,keyboard,ember,,I0406,brand_typo
+Q120,camera waterproof pro,attr,train,762.51,camera,,waterproof,I1023,none
+Q121,vacuum cordless classic,attr,train,406.4,vacuum,,cordless,I0456,none
+Q122,camera compact pro,attr,train,473.39,camera,,compact,I0783,none
+Q123,quil laptop,brand,train,1363.96,laptop,quill,,I0314,brand_typo
+Q124,dune backpack,brand,train,67.26,backpack,dune,,I0463,none
+Q125,brynn backpack laptop,brand_attr,train,130.42,backpack,brynn,laptop,I0451,none
+Q126,dune backpack laptop,brand_attr,val,75.16,backpack,dune,laptop,I0391,none
+Q127,indig speaker,brand,test,86.4,speaker,indigo,,I0584,brand_typo
+Q128,sable monitor gamer,brand_attr,train,500.87,monitor,sable,gaming,I0669,attr_variant
+Q129,camera water resistant classic,attr,train,1427.88,camera,,waterproof,I0867,attr_variant
+Q130,alba headphones over ear,brand_attr,train,126.9,headphones,alba,over ear,I0685,none
+Q131,smartwatch geo track pro,attr,val,315.95,smartwatch,,gps,I0498,attr_variant
+Q132,tablet children plus,attr,train,514.53,tablet,,kids,I0683,attr_variant
+Q133,umbr tablet android,brand_attr,test,1417.78,tablet,umbra,android,I1115,brand_typo
+Q134,backpack minimalist classic,attr,train,172.04,backpack,,minimal,I1195,attr_variant
+Q135,fenn backpack,brand,test,46.67,backpack,fenn,,I0703,none
+Q136,lume vacuum pet,brand_attr,train,352.52,vacuum,lumen,pet,I0576,brand_typo
+Q137,taro vacuum handheld,brand_attr,train,353.28,vacuum,taro,handheld,I1068,none
+Q138,brynn speaker portability,brand_attr,test,187.77,speaker,brynn,portable,I0896,attr_variant
+Q139,ope backpack,brand,train,54.34,backpack,opel,,I1063,brand_typo
+Q140,gable coffee maker grinder,brand_attr,test,108.16,coffee maker,gable,grinder,I1024,none
+Q141,umbr camera dslr,brand_attr,val,758.62,camera,umbra,dslr,I0099,brand_typo
+Q142,running shoes cushion max,attr,train,160.26,running shoes,,cushioned,I0881,attr_variant
+Q143,indigo speaker portable,brand_attr,val,112.84,speaker,indigo,portable,I0152,none
+Q144,rune coffee maker single serve,brand_attr,train,171.57,coffee maker,rune,single serve,I0076,none
+Q145,jolt monitor,brand,train,229.26,monitor,jolt,,I0513,none
+Q146,opel laptop 16 gb memory,brand_attr,train,674.17,laptop,opel,16gb ram,I0890,attr_variant
+Q147,fenn laptop,brand,train,1179.07,laptop,fenn,,I0542,none
+Q148,coffee maker grinder max,attr,val,153.09,coffee maker,,grinder,I0400,none
+Q149,iris running shoes cushioned,brand_attr,val,123.6,running shoes,iris,cushioned,I0173,none
+Q150,woven running shoes,brand,train,234.26,running shoes,woven,,I0353,none
+Q151,kestrel headphones wireless,brand_attr,test,156.06,headphones,kestrel,wireless,I0601,none
+Q152,coffee maker expresso plus,attr,test,151.43,coffee maker,,espresso,I0340,attr_variant
+Q153,alba coffee maker single cup,brand_attr,train,167.18,coffee maker,alba,single serve,I0424,attr_variant
+Q154,jun smartwatch gps,brand_attr,val,288.98,smartwatch,juno,gps,I0318,brand_typo
+Q155,nex laptop,brand,train,879.96,laptop,nexa,,I0062,brand_typo
+Q156,fenn keyboard wireless,brand_attr,train,137.36,keyboard,fenn,wireless,I0646,none
+Q157,nexa running shoes racing,brand_attr,train,72.07,running shoes,nexa,racing,I0017,none
+Q158,iri camera mirrorless,brand_attr,train,1067.1,camera,iris,mirrorless,I0399,brand_typo
+Q159,sable smartwatch amoled,brand_attr,train,264.2,smartwatch,sable,amoled,I0006,none
+Q160,backpack laptop plus,attr,train,65.84,backpack,,laptop,I0763,none
+Q161,lume running shoes,brand,val,161.76,running shoes,lumen,,I0425,brand_typo
+Q162,umbra headphones noise cancelling,brand_attr,train,196.95,headphones,umbra,noise cancelling,I0289,none
+Q163,grove laptop oled screen,brand_attr,train,1655.92,laptop,grove,oled screen,I0302,none
+Q164,juno running shoes,brand,test,99.42,running shoes,juno,,I0677,none
+Q165,sabl keyboard ergonomic,brand_attr,train,84.8,keyboard,sable,ergonomic,I0622,brand_typo
+Q166,camera compact lite,attr,train,436.4,camera,,compact,I0591,none
+Q167,indig vacuum,brand,train,374.75,vacuum,indigo,,I0444,brand_typo
+Q168,zephy running shoes,brand,train,215.23,running shoes,zephyr,,I1097,brand_typo
+Q169,lof smartwatch,brand,train,228.15,smartwatch,loft,,I0030,brand_typo
+Q170,coffee maker drip pro,attr,train,198.87,coffee maker,,drip,I0712,none
+Q171,loft backpack minimal,brand_attr,train,108.25,backpack,loft,minimal,I1015,none
+Q172,kestrel laptop,brand,train,1797.75,laptop,kestrel,,I0962,none
+Q173,running shoes racer max,attr,train,148.24,running shoes,,racing,I0521,attr_variant
+Q174,woven monitor curved,brand_attr,train,651.09,monitor,woven,curved,I0249,none
+Q175,juno vacuum cordless,brand_attr,train,196.03,vacuum,juno,cordless,I0600,none
+Q176,iris headphones,brand,train,144.2,headphones,iris,,I0457,none
+Q177,tablet stylus classic,attr,val,379.37,tablet,,stylus,I0503,none
+Q178,iris speaker,brand,train,130.89,speaker,iris,,I0980,none
+Q179,juno keyboard mechanical,brand_attr,test,149.21,keyboard,juno,mechanical,I0394,none
+Q180,cinder monitor gamer,brand_attr,train,400.55,monitor,cinder,gaming,I0081,attr_variant
+Q181,helix speaker portable,brand_attr,train,301.55,speaker,helix,portable,I0272,none
+Q182,monitor gamer classic,attr,test,447.15,monitor,,gaming,I1173,attr_variant
+Q183,keyboard ergo classic,attr,test,129.37,keyboard,,ergonomic,I0646,attr_variant
+Q184,jolt keyboard mechanical,brand_attr,train,113.19,keyboard,jolt,mechanical,I0418,none
+Q185,keyboard rgb lite,attr,train,96.37,keyboard,,rgb,I0598,none
+Q186,nexa speaker,brand,val,153.79,speaker,nexa,,I1112,none
+Q187,indigo vacuum hand held,brand_attr,train,363.46,vacuum,indigo,handheld,I0444,attr_variant
+Q188,smartwatch amoled lite,attr,train,287.41,smartwatch,,amoled,I0006,none
+Q189,harbor monitor gaming,brand_attr,train,326.13,monitor,harbor,gaming,I0753,none
+Q190,keyboard ergo lite,attr,train,99.76,keyboard,,ergonomic,I0190,attr_variant
+Q191,daxin laptop 16 gb memory,brand_attr,train,1981.9,laptop,daxin,16gb ram,I0626,attr_variant
+Q192,quill smartwatch amoled,brand_attr,train,465.95,smartwatch,quill,amoled,I0750,none
+Q193,taro vacuum hepa,brand_attr,test,214.77,vacuum,taro,hepa,I0300,none
+Q194,umbra coffee maker single serve,brand_attr,train,202.79,coffee maker,umbra,single serve,I1144,none
+Q195,tablet drawing plus,attr,test,575.97,tablet,,drawing,I0695,none
+Q196,quill speaker disco,brand_attr,train,173.37,speaker,quill,party,I0092,attr_variant
+Q197,sable headphones recording,brand_attr,train,111.74,headphones,sable,studio,I0853,attr_variant
+Q198,headphones noise cancelling max,attr,train,234.68,headphones,,noise cancelling,I0421,none
+Q199,dune smartwatch heart rate,brand_attr,val,213.39,smartwatch,dune,heart rate,I0630,none
+Q200,bryn monitor,brand,train,462.3,monitor,brynn,,I0033,brand_typo
+Q201,piqu speaker smart,brand_attr,test,112.78,speaker,pique,smart,I0296,brand_typo
+Q202,tablet rugged pro,attr,train,465.2,tablet,,rugged,I0191,none
+Q203,laptop 16 gb memory lite,attr,test,860.41,laptop,,16gb ram,I0506,attr_variant
+Q204,speaker portability lite,attr,train,178.12,speaker,,portable,I0440,attr_variant
+Q205,lumen speaker disco,brand_attr,train,223.7,speaker,lumen,party,I0764,attr_variant
+Q206,mica running shoes,brand,test,146.29,running shoes,mica,,I0509,none
+Q207,headphones earbud max,attr,test,124.21,headphones,,earbud,I1033,none
+Q208,north monitor ultra wide,brand_attr,val,417.7,monitor,north,ultrawide,I0357,attr_variant
+Q209,coffee maker espresso classic,attr,val,192.53,coffee maker,,espresso,I0868,none
+Q210,coffee maker espresso max,attr,test,173.75,coffee maker,,espresso,I0520,none
+Q211,opel monitor gaming,brand_attr,test,250.88,monitor,opel,gaming,I0897,none
+Q212,coffee maker portable plus,attr,train,119.65,coffee maker,,portable,I0100,none
+Q213,lumen headphones earbud,brand_attr,train,322.74,headphones,lumen,earbud,I0049,none
+Q214,quill laptop ultrabook,brand_attr,train,946.58,laptop,quill,ultrabook,I1190,none
+Q215,harbor backpack waterproof,brand_attr,train,59.91,backpack,harbor,waterproof,I0019,none
+Q216,fenn smartwatch,brand,test,240.83,smartwatch,fenn,,I0186,none
+Q217,brisk smartwatch solar,brand_attr,train,232.72,smartwatch,brisk,solar,I0702,none
+Q218,daxin monitor gamer,brand_attr,train,363.17,monitor,daxin,gaming,I0381,attr_variant
+Q219,quil backpack hiking,brand_attr,val,108.64,backpack,quill,hiking,I0823,brand_typo
+Q220,kestrel headphones on ear,brand_attr,train,207.56,headphones,kestrel,over ear,I0133,attr_variant
+Q221,quill backpack waterproof,brand_attr,train,140.92,backpack,quill,waterproof,I1075,none
+Q222,brisk running shoes,brand,train,112.96,running shoes,brisk,,I1169,none
+Q223,grove backpack travel,brand_attr,train,103.44,backpack,grove,travel,I0403,none
+Q224,daxin laptop gaming,brand_attr,test,790.38,laptop,daxin,gaming,I0110,none
+Q225,kestrel backpack travel,brand_attr,val,63.58,backpack,kestrel,travel,I0247,none
+Q226,north tablet kids,brand_attr,test,806.12,tablet,north,kids,I0323,none
+Q227,mica speaker,brand,val,138.2,speaker,mica,,I0368,none
+Q228,brisk headphones over ear,brand_attr,test,199.37,headphones,brisk,over ear,I0253,none
+Q229,mica coffee maker,brand,train,220.05,coffee maker,mica,,I0412,none
+Q230,echelon smartwatch solar,brand_attr,train,164.09,smartwatch,echelon,solar,I0666,none
+Q231,cobalt monitor,brand,train,227.77,monitor,cobalt,,I0873,none
+Q232,cinder headphones studio,brand_attr,train,264.26,headphones,cinder,studio,I0793,none
+Q233,vanta tablet,brand,train,522.85,tablet,vanta,,I0551,none
+Q234,running shoes trail plus,attr,train,138.25,running shoes,,trail,I1013,none
+Q235,quill smartwatch heart rate,brand_attr,train,158.71,smartwatch,quill,heart rate,I0558,none
+Q236,mic speaker portable,brand_attr,val,139.89,speaker,mica,portable,I0368,brand_typo
+Q237,vacuum air filter classic,attr,test,278.99,vacuum,,hepa,I0852,attr_variant
+Q238,backpack laptop pro,attr,train,89.0,backpack,,laptop,I1087,none
+Q239,cinde monitor,brand,test,364.13,monitor,cinder,,I0081,brand_typo
+Q240,gabl monitor,brand,train,408.07,monitor,gable,,I0453,brand_typo
+Q241,jolt tablet rugged,brand_attr,train,654.91,tablet,jolt,rugged,I0239,none
+Q242,helix coffee maker,brand,test,170.78,coffee maker,helix,,I0880,none
+Q243,laptop refurbished plus,attr,train,960.94,laptop,,refurbished,I0542,none
+Q244,smartwatch fitness plus,attr,train,198.79,smartwatch,,fitness,I0942,none
+Q245,nort keyboard,brand,train,77.92,keyboard,north,,I0658,brand_typo
+Q246,echelon keyboard ergo,brand_attr,train,90.55,keyboard,echelon,ergonomic,I0526,attr_variant
+Q247,juno smartwatch amoled,brand_attr,val,441.87,smartwatch,juno,amoled,I0018,none
+Q248,keyboard compakt lite,attr,train,147.13,keyboard,,compact,I0634,attr_variant
+Q249,kestrel laptop 16gb ram,brand_attr,train,1652.14,laptop,kestrel,16gb ram,I0962,none
+Q250,sabl running shoes waterproof,brand_attr,train,144.23,running shoes,sable,waterproof,I0317,brand_typo
+Q251,daxi camera 4k video,brand_attr,train,1632.77,camera,daxin,4k video,I0087,brand_typo
+Q252,kestrel smartwatch,brand,test,525.91,smartwatch,kestrel,,I1134,none
+Q253,running shoes cushioned plus,attr,train,82.14,running shoes,,cushioned,I0365,none
+Q254,nort backpack,brand,val,84.65,backpack,north,,I0043,brand_typo
+Q255,keyboard rgb classic,attr,train,91.55,keyboard,,rgb,I0778,none
+Q256,kestre laptop,brand,train,882.11,laptop,kestrel,,I0494,brand_typo
+Q257,quil smartwatch gps,brand_attr,train,424.4,smartwatch,quill,gps,I0990,brand_typo
+Q258,vacuum pet max,attr,train,317.26,vacuum,,pet,I0384,none
+Q259,keyboard mechanic classic,attr,train,95.48,keyboard,,mechanical,I0514,attr_variant
+Q260,loft speaker,brand,val,133.78,speaker,loft,,I0200,none
+Q261,juno keyboard wireless,brand_attr,test,80.0,keyboard,juno,wireless,I0274,none
+Q262,woven running shoes lightweight,brand_attr,train,202.18,running shoes,woven,lightweight,I0353,none
+Q263,camera mirrorless max,attr,test,485.68,camera,,mirrorless,I0375,none
+Q264,mako camera,brand,train,409.81,camera,mako,,I0135,none
+Q265,running shoes trail pro,attr,val,117.67,running shoes,,trail,I0509,none
+Q266,speaker portable plus,attr,test,296.28,speaker,,portable,I1076,none
+Q267,rune running shoes cushion,brand_attr,train,76.36,running shoes,rune,cushioned,I0305,attr_variant
+Q268,mako speaker intelligent,brand_attr,val,118.89,speaker,mako,smart,I0512,attr_variant
+Q269,aure vacuum hepa,brand_attr,train,317.43,vacuum,aurex,hepa,I0084,brand_typo
+Q270,woven smartwatch,brand,train,272.41,smartwatch,woven,,I0150,none
+Q271,yarro keyboard,brand,train,92.92,keyboard,yarrow,,I0442,brand_typo
+Q272,vacuum pet lite,attr,train,447.01,vacuum,,pet,I0588,none
+Q273,indigo backpack hiking,brand_attr,test,81.52,backpack,indigo,hiking,I0499,none
+Q274,tablet stylus max,attr,train,650.19,tablet,,stylus,I0875,none
+Q275,mak running shoes,brand,train,144.56,running shoes,mako,,I0833,brand_typo
+Q276,fenn coffee maker,brand,train,87.29,coffee maker,fenn,,I0688,none
+Q277,flint keyboard rgb,brand_attr,train,152.89,keyboard,flint,rgb,I0886,none
+Q278,opel headphones noise cancelling,brand_attr,train,328.99,headphones,opel,noise cancelling,I0865,none
+Q279,cinder backpack travel,brand_attr,train,106.9,backpack,cinder,travel,I0211,none
+Q280,yarrow speaker party,brand_attr,test,294.34,speaker,yarrow,party,I0320,none
+Q281,running shoes waterproof pro,attr,test,76.9,running shoes,,waterproof,I0329,none
+Q282,camera dslr max,attr,test,971.09,camera,,dslr,I0711,none
+Q283,yarro keyboard rgb,brand_attr,val,109.98,keyboard,yarrow,rgb,I1054,brand_typo
+Q284,nex vacuum robot,brand_attr,train,219.88,vacuum,nexa,robot,I0888,brand_typo
+Q285,flint monitor,brand,train,301.28,monitor,flint,,I1017,none
+Q286,cobalt coffee maker espresso,brand_attr,train,250.19,coffee maker,cobalt,espresso,I0832,none
+Q287,juno vacuum pet,brand_attr,train,361.61,vacuum,juno,pet,I0468,none
+Q288,brisk monitor gamer,brand_attr,train,350.99,monitor,brisk,gaming,I1161,attr_variant
+Q289,dune speaker,brand,train,205.21,speaker,dune,,I0860,none
+Q290,alba laptop 16gb ram,brand_attr,train,1719.95,laptop,alba,16gb ram,I0998,none
+Q291,aurex monitor portable,brand_attr,test,268.58,monitor,aurex,portable,I1077,none
+Q292,kite laptop refurbished,brand_attr,val,1033.93,laptop,kite,refurbished,I0722,none
+Q293,running shoes waterproof lite,attr,val,183.26,running shoes,,waterproof,I0533,none
+Q294,ope headphones,brand,train,121.13,headphones,opel,,I0661,brand_typo
+Q295,loft vacuum robot,brand_attr,val,483.89,vacuum,loft,robot,I0780,none
+Q296,aurex running shoes waterproof,brand_attr,train,170.13,running shoes,aurex,waterproof,I0197,none
+Q297,keyboard ergonomic plus,attr,train,209.23,keyboard,,ergonomic,I0550,none
+Q298,rune speaker party,brand_attr,train,322.54,speaker,rune,party,I0596,none
+Q299,ember running shoes,brand,val,231.28,running shoes,ember,,I0389,none
+Q300,helix tablet drawing,brand_attr,val,402.54,tablet,helix,drawing,I0107,none
+Q301,opel smartwatch heart rate,brand_attr,train,196.54,smartwatch,opel,heart rate,I0546,none
+Q302,opel running shoes racing,brand_attr,train,126.36,running shoes,opel,racing,I0653,none
+Q303,smartwatch gps pro,attr,val,589.01,smartwatch,,gps,I1134,none
+Q304,gable monitor gaming,brand_attr,train,450.58,monitor,gable,gaming,I1005,none
+Q305,nexa vacuum,brand,test,450.38,vacuum,nexa,,I1140,none
+Q306,taro running shoes,brand,train,91.23,running shoes,taro,,I0209,none
+Q307,sable headphones,brand,val,134.19,headphones,sable,,I0037,none
+Q308,dune smartwatch,brand,val,362.91,smartwatch,dune,,I0738,none
+Q309,iri headphones,brand,train,176.52,headphones,iris,,I0781,brand_typo
+Q310,loft vacuum,brand,train,451.31,vacuum,loft,,I0780,none
+Q311,fenn monitor portable,brand_attr,test,522.15,monitor,fenn,portable,I0189,none
+Q312,jolt speaker party,brand_attr,test,209.84,speaker,jolt,party,I0956,none
+Q313,camera mirror less classic,attr,train,753.69,camera,,mirrorless,I0351,attr_variant
+Q314,kestrel headphones noise cancelling,brand_attr,train,92.21,headphones,kestrel,noise cancelling,I0265,none
+Q315,vacuum handheld classic,attr,test,859.35,vacuum,,handheld,I0672,none
+Q316,speaker bluetooth lite,attr,train,98.63,speaker,,bluetooth,I0356,none
+Q317,alba headphones,brand,test,179.87,headphones,alba,,I0985,none
+Q318,yarrow camera,brand,val,804.81,camera,yarrow,,I0147,none
+Q319,xeno camera,brand,train,496.51,camera,xeno,,I0471,none
+Q320,lumen laptop,brand,test,874.84,laptop,lumen,,I0986,none
+Q321,iris coffee maker,brand,val,150.61,coffee maker,iris,,I0196,none
+Q322,gable tablet,brand,test,713.62,tablet,gable,,I0971,none
+Q323,backpack minimal classic,attr,train,75.63,backpack,,minimal,I0691,none
+Q324,tablet android pro,attr,train,462.28,tablet,,android,I0563,none
+Q325,camera waterproof lite,attr,val,1378.11,camera,,waterproof,I0627,none
+Q326,ember running shoes lightweight,brand_attr,val,122.98,running shoes,ember,lightweight,I0113,none
+Q327,laptop gaming lite,attr,train,1778.26,laptop,,gaming,I0194,none
+Q328,helix smartwatch,brand,val,273.09,smartwatch,helix,,I0354,none
+Q329,loft headphones noise canceling,brand_attr,train,211.68,headphones,loft,noise cancelling,I0481,attr_variant
+Q330,yarrow keyboard,brand,train,122.8,keyboard,yarrow,,I1054,none
+Q331,kestre smartwatch amoled,brand_attr,val,245.37,smartwatch,kestrel,amoled,I0798,brand_typo
+Q332,xeno backpack hiking,brand_attr,val,134.47,backpack,xeno,hiking,I0595,none
+Q333,jol vacuum robot,brand_attr,test,174.94,vacuum,jolt,robot,I0912,brand_typo
+Q334,aurex laptop ultrabook,brand_attr,train,709.16,laptop,aurex,ultrabook,I0386,none
+Q335,monitor portable lite,attr,train,536.05,monitor,,portable,I0489,none
+Q336,laptop ultrabook plus,attr,train,925.47,laptop,,ultrabook,I0098,none
+Q337,harbor camera mirrorless,brand_attr,test,1240.44,camera,harbor,mirrorless,I0651,none
+Q338,cobalt laptop,brand,train,1128.88,laptop,cobalt,,I0530,none
+Q339,kestrel smartwatch amoled,brand_attr,test,260.26,smartwatch,kestrel,amoled,I0378,none
+Q340,aure vacuum,brand,val,318.81,vacuum,aurex,,I0552,brand_typo
+Q341,ope monitor,brand,train,372.03,monitor,opel,,I0501,brand_typo
+Q342,headphones earbud plus,attr,val,149.59,headphones,,earbud,I1117,none
+Q343,echelon vacuum hepa,brand_attr,test,230.81,vacuum,echelon,hepa,I0732,none
+Q344,umbra backpack traveller,brand_attr,val,61.76,backpack,umbra,travel,I0607,attr_variant
+Q345,vacuum cordless plus,attr,train,188.6,vacuum,,cordless,I0156,none
+Q346,smartwatch sun powered lite,attr,train,332.79,smartwatch,,solar,I1026,attr_variant
+Q347,grove camera compakt,brand_attr,val,1971.67,camera,grove,compact,I0435,attr_variant
+Q348,cinder vacuum cord free,brand_attr,val,243.92,vacuum,cinder,cordless,I0132,attr_variant
+Q349,laptop 16gb ram pro,attr,val,1482.52,laptop,,16gb ram,I0626,none
+Q350,coffee maker expresso classic,attr,train,320.33,coffee maker,,espresso,I0616,attr_variant
